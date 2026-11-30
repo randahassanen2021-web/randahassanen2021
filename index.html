@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dr. Randa's English Family</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +24,9 @@
   --on-color:#120f1f; --sun-ink:#2a2000; color-scheme:dark}
 
 *{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0}
+img{max-width:100%}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
 .wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1,h2,h3{font-family:var(--display);line-height:1.1;text-wrap:balance;margin:0}
@@ -51,7 +54,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
 .nav ul a{color:var(--muted);text-decoration:none;font-weight:600}
 .nav ul a:hover{color:var(--ink)}
-@media (max-width:820px){.nav ul{display:none}}
+@media (max-width:1060px){.nav ul{display:none}}
 
 /* hero */
 .hero{padding-block:clamp(44px,7vw,84px) clamp(48px,7vw,80px);overflow:hidden}
@@ -170,6 +173,116 @@ footer{padding-block:28px;color:var(--muted);font-size:.9rem;border-top:1px soli
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 
+
+/* conditionals */
+.cond{background:color-mix(in srgb,var(--future) 8%,var(--bg))}
+.cond .eyebrow{color:var(--future)}
+.cond .head .ar{color:var(--muted)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.cc{background:var(--surface);border-radius:20px;padding:22px;display:grid;gap:10px;align-content:start;border-top:8px solid var(--g)}
+.cnum{font-weight:800;color:var(--g);text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
+.cex{font-weight:600;font-size:1.05rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* verbs */
+.vtools{display:grid;gap:14px;margin-bottom:18px}
+#vsearch{max-width:420px;border-radius:999px;padding:.75em 1.2em;background:var(--surface)}
+.vfilters{display:flex;flex-wrap:wrap;gap:8px}
+.vfilters .tab{font-size:.85rem}
+.vtable-wrap{overflow:auto;max-height:520px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
+.vtable{width:100%;border-collapse:collapse;min-width:520px}
+.vtable th,.vtable td{padding:10px 16px;text-align:left;border-bottom:1px solid var(--line)}
+.vtable thead th{position:sticky;top:0;background:var(--surface);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);z-index:1}
+.vtable td:first-child{font-weight:700;border-left:5px solid var(--vg)}
+.vtable td:nth-child(4){font-family:var(--arabic);direction:rtl;text-align:right;color:var(--muted)}
+.vtable tbody tr:hover{background:color-mix(in srgb,var(--vg) 8%,transparent)}
+/* mistakes */
+.mistakes{background:color-mix(in srgb,var(--sun) 12%,var(--bg))}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.mc{background:var(--surface);border-radius:16px;padding:16px 18px;display:grid;gap:4px}
+.mc .wrong{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--past);text-decoration-thickness:2px}
+.mc .right{font-weight:700;color:var(--ink)}
+.mc .right::before{content:"✓ ";color:var(--present)}
+.mc .why{font-size:.88rem;color:var(--muted)}
+/* pronunciation */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.pc{background:var(--surface);border-radius:20px;padding:22px;display:grid;gap:12px;align-content:start;border:2px solid color-mix(in srgb,var(--g) 40%,transparent)}
+.pc h3{color:var(--g)}
+.pc p{color:var(--muted)}
+.pairs{display:flex;flex-wrap:wrap;gap:8px}
+.pairs span{background:var(--g);color:var(--on-color);font-weight:700;border-radius:10px;padding:.25em .7em}
+/* faq */
+.faq{background:color-mix(in srgb,var(--sky) 8%,var(--bg))}
+.faq-list{display:grid;gap:10px;max-width:820px}
+.faq details{background:var(--surface);border-radius:16px;padding:16px 20px}
+.faq summary{cursor:pointer;font-weight:700;font-size:1.05rem}
+.faq details p{color:var(--muted);margin-top:10px}
+
+/* learning menu */
+.lmenu{border-bottom:1px solid var(--line);background:var(--surface)}
+.lmenu .wrap{display:flex;gap:8px;align-items:center;overflow-x:auto;padding-block:12px;scrollbar-width:thin}
+.lmenu-label{font-weight:700;font-size:.85rem;color:var(--muted);white-space:nowrap;margin-right:4px}
+.lmenu a{white-space:nowrap;text-decoration:none;font-weight:700;font-size:.88rem;color:var(--ink);padding:.4em .9em;border-radius:999px;background:color-mix(in srgb,var(--c) 16%,transparent);border:1.5px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.lmenu a:hover{background:var(--c);color:var(--on-color)}
+/* conversations */
+.convs .eyebrow{color:var(--past)}
+.convs .head .ar{color:var(--muted)}
+.cpick{display:grid;gap:10px;margin-bottom:22px}
+.cpick-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cpick-row b{font-family:var(--display);width:72px;color:var(--g)}
+.cpick button{font:700 .88rem var(--body);padding:.5em 1em;border-radius:999px;border:2px solid var(--g);background:transparent;color:var(--ink);cursor:pointer}
+.cpick button[aria-pressed="true"]{background:var(--g);color:var(--on-color)}
+.cpanel{background:var(--surface);border-radius:24px;padding:clamp(18px,3vw,28px);display:grid;gap:20px;border-top:8px solid var(--g)}
+.cpanel-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.cpanel-top > div:first-child{display:grid;gap:8px}
+.cpanel-time{font-weight:800;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--g)}
+.cpanel h3{font-size:1.5rem}
+.cpractice{display:flex;flex-wrap:wrap;gap:8px}
+.cpractice .tab{font-size:.85rem;--t:var(--g)}
+.chat{display:grid;gap:12px}
+.bubble{max-width:min(78%,560px);padding:12px 16px;border-radius:18px;display:grid;gap:2px;font-size:1.02rem}
+.bubble small{font-weight:800;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
+.bubble.omar{justify-self:start;background:color-mix(in srgb,var(--sky) 14%,var(--bg));border-bottom-left-radius:4px}
+.bubble.omar small{color:var(--sky)}
+.bubble.sara{justify-self:end;background:color-mix(in srgb,var(--pink) 14%,var(--bg));border-bottom-right-radius:4px}
+.bubble.sara small{color:var(--pink)}
+.bubble mark{background:color-mix(in srgb,var(--g) 30%,transparent);color:inherit;border-radius:4px;padding:0 .15em;font-weight:700}
+.bubble.hide{cursor:pointer;border:2px dashed var(--g);font:inherit;text-align:left;color:var(--ink)}
+.bubble.hide .line{filter:blur(6px);user-select:none}
+.bubble.hide .yt{font-size:.85rem;font-weight:700;color:var(--g)}
+.cnav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media (max-width:560px){.bubble{max-width:92%}.cpick-row b{width:100%}}
+/* slang */
+.slang{background:color-mix(in srgb,var(--pink) 8%,var(--bg))}
+.slang .eyebrow{color:var(--pink)}
+.slang .head .ar,.idioms .head .ar{color:var(--muted)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.sc{background:var(--surface);border-radius:18px;padding:18px 20px;display:grid;gap:8px;align-content:start;border-left:6px solid var(--g)}
+.sc h3{font-size:1.25rem}
+.sc .stype{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
+.sc .smean{font-weight:600}
+.sc .sex{color:var(--muted);font-style:italic}
+/* idioms */
+.idioms .eyebrow{color:var(--future)}
+.itools{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:22px}
+.igrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.ic{background:var(--surface);border-radius:20px;padding:20px;display:grid;gap:10px;align-content:start;text-align:left;font:inherit;color:var(--ink);border:2px solid color-mix(in srgb,var(--g) 35%,transparent);position:relative;overflow:hidden}
+.ic::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:color-mix(in srgb,var(--g) 18%,transparent)}
+.ic h3{font-size:1.2rem;color:var(--g);position:relative;z-index:1;padding-right:30px}
+.ic .imean{font-weight:600}
+.ic .iex{color:var(--muted);font-style:italic}
+.ic .iar{font-family:var(--arabic);direction:rtl;color:var(--muted);font-size:.92rem}
+.igrid.quiz-on .ic{cursor:pointer}
+.igrid.quiz-on .ic:not(.open) .reveal{filter:blur(7px);user-select:none}
+.igrid.quiz-on .ic:not(.open)::before{content:"Tap to see the meaning";position:absolute;bottom:14px;left:20px;font-size:.8rem;font-weight:700;color:var(--g);z-index:1}
+.reveal{display:grid;gap:8px}
+
+/* arabic toggles */
+.ar-toggle{justify-self:start;display:inline-flex;align-items:center;gap:.5em;font:700 .82rem var(--body);padding:.45em .95em;border-radius:999px;border:1.5px solid var(--g,var(--sky));background:color-mix(in srgb,var(--g,var(--sky)) 10%,transparent);color:var(--ink);cursor:pointer;position:relative;z-index:1}
+.ar-toggle .ar{font-size:.85rem}
+.ar-toggle[aria-pressed="true"],.ar-toggle[aria-expanded="true"]{background:var(--g,var(--sky));color:var(--on-color)}
+.ar-box{font-family:var(--arabic);direction:rtl;text-align:right;background:color-mix(in srgb,var(--g) 9%,var(--bg));border-radius:12px;padding:10px 14px;display:grid;gap:4px;font-size:.98rem;line-height:1.7;position:relative;z-index:1}
+.ar-box b{color:var(--g)}
+.bar-ar{display:block;font-family:var(--arabic);direction:rtl;text-align:right;color:var(--muted);font-size:.95rem;line-height:1.7;margin-top:4px;padding-top:4px;border-top:1px dashed color-mix(in srgb,var(--ink) 18%,transparent)}
 /* learn together */
 .together .eyebrow{color:var(--pink)}
 .together .head .ar{color:var(--muted)}
@@ -209,16 +322,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.btn,.opt{transition:transform .15s,border-color .15s}.btn:hover{transform:translateY(-2px)}}
 @media (prefers-reduced-motion:reduce){.bar i{transition:none}}
 </style>
+</head><body>
 
 <header>
   <div class="wrap nav">
     <a class="logo" href="#top">Dr. Randa's&nbsp;<i>E</i><i>n</i><i>g</i>lish&nbsp;Family</a>
     <ul>
       <li><a href="#lessons">Lessons</a></li>
-      <li><a href="#tenses">Tenses</a></li>
+      <li><a href="#tenses">Grammar</a></li>
+      <li><a href="#conversations">Conversations</a></li>
+      <li><a href="#slang">Slang</a></li>
+      <li><a href="#idioms">Idioms</a></li>
       <li><a href="#levels">Level test</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#together">Learn together</a></li>
+      <li><a href="#faq">FAQ</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <a class="btn btn-sun" href="#contact">Free lesson</a>
@@ -254,6 +371,22 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div><b>1</b><span>free trial lesson</span></div>
     </div>
   </div>
+
+  <nav class="lmenu" aria-label="Free learning resources">
+    <div class="wrap">
+      <span class="lmenu-label">Free learning:</span>
+      <a href="#tenses" style="--c:var(--present)">12 Tenses</a>
+      <a href="#conversations" style="--c:var(--past)">Conversations</a>
+      <a href="#conditionals" style="--c:var(--future)">Conditionals</a>
+      <a href="#verbs" style="--c:var(--sky)">Irregular verbs</a>
+      <a href="#mistakes" style="--c:var(--sun)">Common mistakes</a>
+      <a href="#pronunciation" style="--c:var(--pink)">Pronunciation</a>
+      <a href="#slang" style="--c:var(--present)">Slang</a>
+      <a href="#idioms" style="--c:var(--future)">Idioms</a>
+      <a href="#levels" style="--c:var(--past)">Level test</a>
+      <a href="#faq" style="--c:var(--sky)">FAQ</a>
+    </div>
+  </nav>
 
   <section id="lessons">
     <div class="wrap">
@@ -300,6 +433,143 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     </div>
   </section>
 
+  <section id="conversations" class="convs">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Tenses in conversation</p>
+        <h2>12 conversations, one for every tense</h2>
+        <p>See each tense in a real conversation between Omar and Sara. The tense is highlighted. To practise, hide one person's lines and say them yourself, then tap to check.</p>
+        <p class="ar">محادثات لكل زمن</p>
+      </div>
+      <div class="cpick" id="cpick"></div>
+      <div class="cpanel" id="cpanel" aria-live="polite">
+        <div class="cpanel-top">
+          <div><p class="cpanel-time" id="cTime"></p><h3 id="cTitle"></h3><span class="formula" id="cFormula"></span></div>
+          <div class="cpractice" role="group" aria-label="Practice mode">
+            <button class="tab" type="button" data-hide="none" aria-pressed="true">Show all</button>
+            <button class="tab" type="button" data-hide="Omar" aria-pressed="false">I'm Omar</button>
+            <button class="tab" type="button" data-hide="Sara" aria-pressed="false">I'm Sara</button>
+            <button class="ar-toggle" type="button" id="cAr" aria-pressed="false"><span>Show Arabic</span> <span class="ar">عرض الترجمة</span></button>
+          </div>
+        </div>
+        <div class="chat" id="chat"></div>
+        <div class="cnav">
+          <button class="btn btn-line" type="button" id="cPrev">← Previous tense</button>
+          <button class="btn btn-sun" type="button" id="cNext">Next tense →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="conditionals" class="cond">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Grammar guide</p>
+        <h2>"If" sentences: the 4 conditionals</h2>
+        <p>Conditionals talk about results. The tense after "if" tells you if something is a fact, a real possibility, a dream, or a past regret.</p>
+        <p class="ar">الجمل الشرطية</p>
+      </div>
+      <div class="cgrid">
+        <article class="cc" style="--g:var(--present)"><p class="cnum">Zero</p><h3>Facts</h3><span class="formula">If + present, present</span><p class="cex">If you heat ice, it melts.</p><p class="use">Things that are always true.</p></article>
+        <article class="cc" style="--g:var(--sky)"><p class="cnum">First</p><h3>Real future</h3><span class="formula">If + present, will + V</span><p class="cex">If it rains, we will stay home.</p><p class="use">Something that may really happen.</p></article>
+        <article class="cc" style="--g:var(--future)"><p class="cnum">Second</p><h3>Dreams</h3><span class="formula">If + past, would + V</span><p class="cex">If I had a car, I would drive to work.</p><p class="use">Imaginary or unlikely now.</p></article>
+        <article class="cc" style="--g:var(--past)"><p class="cnum">Third</p><h3>Past regrets</h3><span class="formula">If + had + V3, would have + V3</span><p class="cex">If you had called me, I would have helped.</p><p class="use">The past can't change.</p></article>
+      </div>
+      <p class="tip" style="margin-top:20px;max-width:720px"><b>Tip for Arabic speakers</b>Never put "will" after "if": "If it rains", not "If it will rain".</p>
+    </div>
+  </section>
+
+  <section id="verbs">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" style="color:var(--past)">Irregular verbs</p>
+        <h2>58 irregular verbs you need</h2>
+        <p>These verbs don't take -ed in the past. Learn them in groups: some forms are all the same, some have two the same, and some are all different. Search in English or Arabic.</p>
+      </div>
+      <div class="vtools">
+        <label for="vsearch" class="sr">Search verbs</label>
+        <input id="vsearch" type="search" placeholder="Search: go, write, يكتب…" autocomplete="off">
+        <div class="vfilters" role="group" aria-label="Verb groups">
+          <button class="tab" type="button" data-v="all" aria-pressed="true">All</button>
+          <button class="tab" type="button" data-v="AAA" style="--t:var(--present)" aria-pressed="false">cut · cut · cut</button>
+          <button class="tab" type="button" data-v="ABB" style="--t:var(--sky)" aria-pressed="false">buy · bought · bought</button>
+          <button class="tab" type="button" data-v="ABA" style="--t:var(--pink)" aria-pressed="false">come · came · come</button>
+          <button class="tab" type="button" data-v="ABC" style="--t:var(--future)" aria-pressed="false">go · went · gone</button>
+        </div>
+      </div>
+      <div class="vtable-wrap" tabindex="0" aria-label="Irregular verbs table">
+        <table class="vtable">
+          <thead><tr><th scope="col">Base (V1)</th><th scope="col">Past (V2)</th><th scope="col">Past participle (V3)</th><th scope="col" class="ar">المعنى</th></tr></thead>
+          <tbody id="vbody"></tbody>
+        </table>
+      </div>
+      <p class="hint" id="vcount" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="mistakes" class="mistakes">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" style="color:var(--sun)">Common mistakes</p>
+        <h2>12 mistakes Arabic speakers often make</h2>
+        <p>Many of these come from translating word for word from Arabic. Read the correct sentence out loud a few times so it sounds natural.</p>
+      </div>
+      <div class="mgrid" id="mgrid"></div>
+    </div>
+  </section>
+
+  <section id="pronunciation">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" style="color:var(--pink)">Pronunciation</p>
+        <h2>Sounds to practise</h2>
+        <p>Some English sounds don't exist in Arabic, so they need extra practice. Say each pair of words and listen for the difference.</p>
+      </div>
+      <div class="pgrid">
+        <article class="pc" style="--g:var(--past)"><h3>P and B</h3><p class="pairs"><span>park</span><span>bark</span><span>pen</span><span>Ben</span></p><p>P has a small puff of air. Hold a paper in front of your mouth: it moves for P, not for B.</p></article>
+        <article class="pc" style="--g:var(--future)"><h3>V and F</h3><p class="pairs"><span>very</span><span>fairy</span><span>van</span><span>fan</span></p><p>Put your top teeth on your bottom lip. For V, turn your voice on so it buzzes.</p></article>
+        <article class="pc" style="--g:var(--present)"><h3>Short e and i</h3><p class="pairs"><span>bed</span><span>bid</span><span>pen</span><span>pin</span></p><p>Open your mouth a little more for e. Keep i short and relaxed.</p></article>
+        <article class="pc" style="--g:var(--sky)"><h3>TH</h3><p class="pairs"><span>think</span><span>sink</span><span>this</span><span>zis</span></p><p>Put the tip of your tongue between your teeth and blow gently.</p></article>
+        <article class="pc" style="--g:var(--pink)"><h3>Starting clusters</h3><p class="pairs"><span>street</span><span>spring</span><span>school</span><span>speak</span></p><p>Don't add a vowel at the start: say "street", not "estreet".</p></article>
+        <article class="pc" style="--g:var(--sun)"><h3>Silent letters</h3><p class="pairs"><span>know</span><span>write</span><span>listen</span><span>hour</span></p><p>Some letters are written but not spoken: the k in know, the w in write, the t in listen, the h in hour.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="slang" class="slang">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Slang</p>
+        <h2>Everyday English slang</h2>
+        <p>Slang is the informal English people use with friends, in chats and on social media. It helps you understand films, songs and native speakers, but don't use it in exams, emails or job interviews.</p>
+        <p class="ar">العامية الإنجليزية</p>
+      </div>
+      <div class="tabs" role="group" aria-label="Slang type">
+        <button class="tab" type="button" data-s="all" aria-pressed="true">All</button>
+        <button class="tab" type="button" data-s="everyday" style="--t:var(--present)" aria-pressed="false">Everyday</button>
+        <button class="tab" type="button" data-s="texting" style="--t:var(--sky)" aria-pressed="false">Texting &amp; speech</button>
+        <button class="tab" type="button" data-s="genz" style="--t:var(--pink)" aria-pressed="false">Young people</button>
+      </div>
+      <div class="sgrid" id="sgrid"></div>
+    </div>
+  </section>
+
+  <section id="idioms" class="idioms">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Idioms</p>
+        <h2>English idioms and what they really mean</h2>
+        <p>An idiom is a group of words with a meaning you can't guess from each word. "It's a piece of cake" has nothing to do with cake! Hide the meanings to test yourself, then tap a card to check.</p>
+        <p class="ar">التعبيرات الاصطلاحية</p>
+      </div>
+      <div class="itools">
+        <button class="btn btn-line" type="button" id="idiomToggle" aria-pressed="false">Hide meanings: test yourself</button>
+        <span class="hint" id="idiomHint"></span>
+      </div>
+      <div class="igrid" id="igrid"></div>
+    </div>
+  </section>
+
   <section id="levels" class="levels">
     <div class="wrap">
       <div class="head">
@@ -339,6 +609,23 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <p>I'm an English teacher helping students in Egypt and across the Arab world improve their English. I understand the challenges Arabic speakers face, from pronunciation to tenses, and I build every lesson around them.</p>
         <p>My goal is simple: help you use English with confidence in your studies, your career and your daily life.</p>
         <div class="facts"><span>Online lessons</span><span>Arabic-speaking learners</span><span>Kids, teens &amp; adults</span><span>Flexible times</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" style="color:var(--sky)">Questions</p>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>Who are the lessons for?</summary><p>Children, teens and adults in Egypt and across the Arab world, from complete beginners to advanced learners preparing for IELTS, TOEFL or work.</p></details>
+        <details><summary>How do online lessons work?</summary><p>We meet on Zoom or Google Meet. You only need a phone, tablet or computer with an internet connection. I share materials on screen and send you practice after each lesson.</p></details>
+        <details><summary>I'm a beginner. Can I start?</summary><p>Yes. I can explain in Arabic when you need it, and we start from the basics at a speed that feels comfortable.</p></details>
+        <details><summary>Can my family or friends join together?</summary><p>Yes. Family members and friends can learn together in small groups. Tell me how many people and their levels, and I'll suggest the best plan.</p></details>
+        <details><summary>Is the level test free?</summary><p>Yes. The 20-question test on this website is free and gives your result straight away. The free trial lesson also includes a speaking check.</p></details>
+        <details><summary>How much do lessons cost?</summary><p>It depends on the type of lesson, group size and number of lessons. Send me a message on WhatsApp and I'll tell you the prices and packages.</p></details>
       </div>
     </div>
   </section>
@@ -592,6 +879,233 @@ function copyText(text, hintEl, done){
 }
 document.getElementById("copyLink").addEventListener("click", () => copyText(SITE_URL, document.getElementById("shareHint"), "Link copied. Paste it anywhere to share."));
 document.getElementById("copyContact").addEventListener("click", () => copyText("Dr. Randa Hassanen · WhatsApp: +20 109 870 0116 · Email: randahassanen2023@gmail.com", document.getElementById("formHint"), "Contact details copied."));
-</script>
 
+// ===== Irregular verbs
+const VERBS = [["be","was / were","been","يكون"],["begin","began","begun","يبدأ"],["break","broke","broken","يكسر"],["bring","brought","brought","يُحضر"],["build","built","built","يبني"],["buy","bought","bought","يشتري"],["catch","caught","caught","يمسك"],["choose","chose","chosen","يختار"],["come","came","come","يأتي"],["cost","cost","cost","يكلّف"],["cut","cut","cut","يقطع"],["do","did","done","يفعل"],["draw","drew","drawn","يرسم"],["drink","drank","drunk","يشرب"],["drive","drove","driven","يقود"],["eat","ate","eaten","يأكل"],["fall","fell","fallen","يسقط"],["feel","felt","felt","يشعر"],["find","found","found","يجد"],["fly","flew","flown","يطير"],["forget","forgot","forgotten","ينسى"],["get","got","got / gotten","يحصل على"],["give","gave","given","يعطي"],["go","went","gone","يذهب"],["grow","grew","grown","ينمو"],["have","had","had","يملك"],["hear","heard","heard","يسمع"],["keep","kept","kept","يحتفظ"],["know","knew","known","يعرف"],["leave","left","left","يغادر"],["lose","lost","lost","يفقد"],["make","made","made","يصنع"],["meet","met","met","يقابل"],["pay","paid","paid","يدفع"],["put","put","put","يضع"],["read","read","read","يقرأ"],["ride","rode","ridden","يركب"],["run","ran","run","يجري"],["say","said","said","يقول"],["see","saw","seen","يرى"],["sell","sold","sold","يبيع"],["send","sent","sent","يرسل"],["sing","sang","sung","يغني"],["sit","sat","sat","يجلس"],["sleep","slept","slept","ينام"],["speak","spoke","spoken","يتحدث"],["spend","spent","spent","ينفق / يقضي"],["stand","stood","stood","يقف"],["swim","swam","swum","يسبح"],["take","took","taken","يأخذ"],["teach","taught","taught","يُعلّم"],["tell","told","told","يخبر"],["think","thought","thought","يفكر"],["understand","understood","understood","يفهم"],["wake","woke","woken","يستيقظ"],["wear","wore","worn","يرتدي"],["win","won","won","يفوز"],["write","wrote","written","يكتب"]];
+const VCOL = {AAA:"var(--present)",ABB:"var(--sky)",ABA:"var(--pink)",ABC:"var(--future)"};
+const pat = ([a,b,c]) => a===b && b===c ? "AAA" : b===c ? "ABB" : a===c ? "ABA" : "ABC";
+let vFilter = "all";
+function renderVerbs(){
+  const q = document.getElementById("vsearch").value.trim().toLowerCase();
+  const rows = VERBS.filter(v => (vFilter==="all" || pat(v)===vFilter) && (!q || v.some(x => x.toLowerCase().includes(q))));
+  document.getElementById("vbody").innerHTML = rows.map(v => `<tr style="--vg:${VCOL[pat(v)]}"><td>${v[0]}</td><td>${v[1]}</td><td>${v[2]}</td><td>${v[3]}</td></tr>`).join("") || `<tr><td colspan="4" style="--vg:transparent">No verbs found. Try another word.</td></tr>`;
+  document.getElementById("vcount").textContent = `Showing ${rows.length} of ${VERBS.length} verbs`;
+}
+document.getElementById("vsearch").addEventListener("input", renderVerbs);
+document.querySelectorAll("[data-v]").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("[data-v]").forEach(x => x.setAttribute("aria-pressed", x===b)); vFilter = b.dataset.v; renderVerbs();
+}));
+renderVerbs();
+
+// ===== Common mistakes
+const MISTAKES = [
+  ["I am agree with you.","I agree with you.","\"Agree\" is a verb, so it doesn't need \"am\"."],
+  ["She don't like tea.","She doesn't like tea.","Use \"doesn't\" with he, she and it."],
+  ["I am student.","I am a student.","Use a or an before one job or thing."],
+  ["I have 20 years.","I am 20 years old.","In English, you \"are\" an age."],
+  ["I live here since 5 years.","I have lived here for 5 years.","Use present perfect with for and since."],
+  ["He is more taller than me.","He is taller than me.","Short adjectives take -er, not \"more\"."],
+  ["Open the light, please.","Turn on the light, please.","Lights and devices are turned on and off."],
+  ["Can you explain me this?","Can you explain this to me?","We explain something to someone."],
+  ["Let's discuss about the plan.","Let's discuss the plan.","\"Discuss\" doesn't need \"about\"."],
+  ["I need some informations.","I need some information.","\"Information\" has no plural."],
+  ["The people is happy.","The people are happy.","\"People\" is plural."],
+  ["I want to bark my car.","I want to park my car.","Practise the P sound: park, pen, pizza."]
+];
+document.getElementById("mgrid").innerHTML = MISTAKES.map(m => `<div class="mc"><span class="wrong">${esc(m[0])}</span><span class="right">${esc(m[1])}</span><span class="why">${esc(m[2])}</span></div>`).join("");
+
+
+// ===== Arabic translations (same order as the English)
+const CONV_AR = [
+ ["ماذا تفعلين في عطلة نهاية الأسبوع؟","عادةً أزور جدتي. هي تعيش في الجيزة.","هل تطبخ لكِ؟","نعم! هي تصنع أفضل ملوخية. وماذا عنك؟","ألعب كرة القدم مع أصدقائي كل يوم جمعة."],
+ ["مرحباً يا عمر! ماذا تفعل؟","أذاكر لامتحان اللغة الإنجليزية.","هل تعمل على الأزمنة؟","نعم، أتدرّب على المضارع المستمر الآن!","رائع. سأذهب إلى المكتبة لاحقاً. تعالَ معي!"],
+ ["هل سبق لكِ أن زرتِ أسوان؟","نعم، زرتها مرتين. وأنت؟","لا، لم أزرها. لكنني حجزت للتو رحلة للشهر القادم!","رائع! هل جهّزت حقيبتك بعد؟","ليس بعد. اشتريت قبعة جديدة فقط."],
+ ["تبدو متعباً. ماذا كنت تفعل؟","أنظّف الشقة منذ الصباح.","منذ متى وأنت تعمل؟","منذ الساعة الثامنة! وأخي نائم طوال الوقت.","ها! ربما جاء دوره الآن."],
+ ["هل استمتعتِ بالفرح الليلة الماضية؟","نعم! رقصنا حتى منتصف الليل.","ماذا أكلتم؟","قدّموا سمكاً مشوياً وأرزاً. كان لذيذاً.","فاتني الفرح لأن طائرتي وصلت متأخرة."],
+ ["ماذا كنت تفعل في التاسعة الليلة الماضية؟ اتصلت بك.","آسف، كنت أشاهد مباراة كرة القدم.","من كان يلعب؟","كانت مصر تلعب ضد المغرب. كانت مباراة مثيرة!","وبينما كنت تشاهد، كنت أنا أنتظر اتصالك!"],
+ ["كيف كانت السينما؟","سيئة جداً. عندما وصلنا، كان الفيلم قد بدأ بالفعل.","يا للأسف! هل كنتم قد اشتريتم التذاكر عبر الإنترنت؟","نعم، لكننا كنا قد تركناها على طاولة المطبخ!","إذن لم تكونوا قد تفقدتم الحقيبة قبل أن تخرجوا؟"],
+ ["لماذا كنت مبتلاً هكذا أمس؟","كنت أمشي تحت المطر لمدة ساعة.","لماذا لم تأخذ تاكسي؟","كنت أنتظر تاكسي لمدة عشرين دقيقة، لكن لم يتوقف أي واحد.","يا مسكين! هل كانت تمطر طوال اليوم؟","نعم، منذ الصباح."],
+ ["الجو حار جداً هنا.","سأفتح النافذة.","شكراً. هل تعتقدين أنها ستمطر غداً؟","لا، لن تمطر. سيكون الجو مشمساً طوال الأسبوع.","إذن سأذهب إلى الشاطئ يوم السبت!"],
+ ["هل يمكنني الاتصال بك غداً في العاشرة؟","آسف، سأكون أُدرّس حصة في ذلك الوقت.","وماذا عن المساء؟","سأكون أقود السيارة إلى البيت في السادسة، لكن بعد السابعة سأكون مسترخياً.","ممتاز. هل ستكون تستخدم حاسوبك؟ أحتاج مساعدة في سيرتي الذاتية."],
+ ["متى ستكون شقتك الجديدة جاهزة؟","سيكون العمال قد انتهوا بحلول شهر مارس.","هذا سريع! هل ستكونين قد انتقلتِ إليها بحلول رمضان؟","أتمنى ذلك. بحلول ذلك الوقت، سنكون قد اشترينا كل الأثاث.","وأتمنى ألا تكوني قد أنفقتِ كل أموالك!"],
+ ["لقد عملت في تلك المدرسة لفترة طويلة.","نعم. بحلول سبتمبر، سأكون قد قضيت عشر سنوات أُدرّس هناك.","مذهل! وكم سنة ستكون قد عشت في القاهرة؟","بحلول العام القادم، سأكون قد عشت هنا خمسة عشر عاماً.","أصبحت قاهرياً حقيقياً الآن!"]
+];
+const SLANG_AR = [
+ ["أهلاً، كيف حالك؟ / ما الجديد؟","أهلاً يا علي، ما الأخبار؟ لم أرك منذ زمن."],
+ ["جميل، رائع، أو تمام.","حصلت على الوظيفة؟ هذا رائع جداً!"],
+ ["مذهل، رائع جداً.","كانت الحفلة الليلة الماضية مذهلة."],
+ ["الخروج وقضاء وقت الفراغ معاً.","هل تريد أن نخرج إلى المول يوم الجمعة؟"],
+ ["يسترخي؛ يهدأ.","دعنا نسترخي في البيت الليلة."],
+ ["لا مشكلة / العفو.","«آسف على التأخير!» «لا مشكلة.»"],
+ ["مفلس، ليس معه مال.","لا أستطيع الحضور للعشاء. أنا مفلس حتى يوم الراتب."],
+ ["آسف، هذا خطئي.","آسف، أرسلت لك الملف الخطأ."],
+ ["يأكل شيئاً بسرعة.","دعنا نأكل شيئاً سريعاً قبل الدرس."],
+ ["سوف / أريد (في الكلام غير الرسمي).","سأتصل بك لاحقاً. هل تريد أن تأتي؟"],
+ ["نوعاً ما؛ قليلاً.","أنا متعب نوعاً ما اليوم."],
+ ["كلّمني؛ راسلني.","راسلني عندما تكون متفرغاً."],
+ ["موافق؛ أريد أن أنضم.","«بيتزا الليلة؟» «موافق!»"],
+ ["سأعود حالاً (في المحادثات).","سأعود حالاً، هناك أحد على الباب."],
+ ["بدون كذب؛ أنا جاد.","هذا أفضل كشري في القاهرة، بجد."],
+ ["قليلاً، أو في السر.","بصراحة، أفضّل البقاء في البيت الليلة."],
+ ["احكِ لي الأخبار أو النميمة.","قابلته؟ هيا، احكِ لي كل شيء!"],
+ ["يختفي فجأة ويتوقف عن الرد على شخص.","اختفى وتوقف عن الرد عليّ بعد أول لقاء."],
+ ["إحساس أو أجواء المكان.","أحب أجواء هذا المقهى."],
+ ["يؤدي شيئاً بشكل رائع؛ يتألق.","لقد تألقت في العرض التقديمي!"]
+];
+const IDIOM_AR = [
+ ["سهل جداً.","كان الامتحان سهلاً جداً. أنهيته في عشر دقائق."],
+ ["كسر الحاجز وجعل الناس يشعرون بالراحة.","ألقى المعلم نكتة لكسر الحاجز في اليوم الأول."],
+ ["يذاكر بجد.","امتحاناتي تبدأ الأسبوع القادم، لذا يجب أن أذاكر بجد."],
+ ["متوعك قليلاً.","سأبقى في البيت اليوم. أشعر بتوعك بسيط."],
+ ["غالٍ جداً.","هذا الهاتف الجديد غالٍ جداً!"],
+ ["نادراً جداً.","ابن عمي يعيش في الخارج، لذا أراه نادراً جداً."],
+ ["ضرب عصفورين بحجر واحد.","سأزور خالتي وأشتري كتباً في الإسكندرية: عصفوران بحجر واحد."],
+ ["أفشى السر دون قصد.","كانت حفلة مفاجئة، لكن أخي أفشى السر."],
+ ["ننهي العمل لهذا اليوم.","أنجزنا الكثير. لننهِ العمل لهذا اليوم."],
+ ["أصاب كبد الحقيقة؛ قال الشيء الصحيح تماماً.","أصبتَ كبد الحقيقة: المشكلة هي الوقت."],
+ ["في قمة السعادة.","إنها في قمة السعادة منذ نجحت في امتحان الآيلتس."],
+ ["القرار الآن بيدك.","قدّمت عرضي. الآن القرار بيدك."],
+ ["يحمّل نفسه فوق طاقته.","ثلاث دورات ووظيفة بدوام كامل؟ لا تحمّل نفسك فوق طاقتك."],
+ ["يتراجع بسبب الخوف أو التوتر.","تراجع بسبب التوتر قبل خطابه مباشرة."],
+ ["يكشف السر.","هيا، اكشف السر! من سيخطب؟"],
+ ["في المشمش (شيء لن يحدث أبداً).","سينظف غرفته في المشمش!"],
+ ["أن تصل متأخراً خير من ألا تصل أبداً.","بدأت تعلم الإنجليزية في سن الأربعين؟ أن تأتي متأخراً خير من ألا تأتي أبداً!"],
+ ["التكرار يعلّم الشطار.","استمر في التحدث كل يوم. التكرار يعلّم الشطار."]
+];
+
+// ===== Tense conversations
+const CONVS = [
+ {t:"present",n:"Present Simple",f:"Subject + V (he/she/it + s)",l:[
+  ["Omar","What **do** you **do** on weekends?"],["Sara","I usually **visit** my grandmother. She **lives** in Giza."],["Omar","**Does** she **cook** for you?"],["Sara","Yes! She **makes** the best molokhia. What about you?"],["Omar","I **play** football with my friends every Friday."]]},
+ {t:"present",n:"Present Continuous",f:"am / is / are + V-ing",l:[
+  ["Sara","Hi Omar! What **are** you **doing**?"],["Omar","I**'m studying** for my English exam."],["Sara","**Are** you **working** on the tenses?"],["Omar","Yes, I**'m practising** the present continuous right now!"],["Sara","Great. I**'m going** to the library later. Come with me!"]]},
+ {t:"present",n:"Present Perfect",f:"have / has + V3",l:[
+  ["Omar","**Have** you ever **been** to Aswan?"],["Sara","Yes, I**'ve been** there twice. And you?"],["Omar","No, I **haven't**. But I**'ve** just **booked** a trip for next month!"],["Sara","Wonderful! **Have** you **packed** yet?"],["Omar","Not yet. I**'ve** only **bought** a new hat."]]},
+ {t:"present",n:"Present Perfect Continuous",f:"have / has been + V-ing",l:[
+  ["Sara","You look tired. What **have** you **been doing**?"],["Omar","I**'ve been cleaning** the flat all morning."],["Sara","How long **have** you **been working**?"],["Omar","Since eight o'clock! And my brother **has been sleeping** the whole time."],["Sara","Ha! Maybe it's his turn now."]]},
+ {t:"past",n:"Past Simple",f:"Subject + V2",l:[
+  ["Omar","**Did** you **enjoy** the wedding last night?"],["Sara","Yes! We **danced** until midnight."],["Omar","What **did** you **eat**?"],["Sara","They **served** grilled fish and rice. It **was** delicious."],["Omar","I **missed** it because my flight **arrived** late."]]},
+ {t:"past",n:"Past Continuous",f:"was / were + V-ing",l:[
+  ["Sara","What **were** you **doing** at nine last night? I called you."],["Omar","Sorry, I **was watching** the football match."],["Sara","Who **was playing**?"],["Omar","Egypt **was playing** Morocco. It was exciting!"],["Sara","And while you **were watching**, I **was waiting** for your call!"]]},
+ {t:"past",n:"Past Perfect",f:"had + V3",l:[
+  ["Omar","How was the cinema?"],["Sara","Terrible. When we arrived, the film **had** already **started**."],["Omar","Oh no! **Had** you **bought** the tickets online?"],["Sara","Yes, but we **had left** them on the kitchen table!"],["Omar","So you **hadn't checked** your bag before you left?"]]},
+ {t:"past",n:"Past Perfect Continuous",f:"had been + V-ing",l:[
+  ["Sara","Why were you so wet yesterday?"],["Omar","I **had been walking** in the rain for an hour."],["Sara","Why didn't you take a taxi?"],["Omar","I **had been waiting** for one for twenty minutes, but none stopped."],["Sara","Poor you! **Had** it **been raining** all day?"],["Omar","Yes, since the morning."]]},
+ {t:"future",n:"Future Simple",f:"will + V",l:[
+  ["Omar","It's so hot in here."],["Sara","I**'ll open** the window."],["Omar","Thanks. Do you think it **will rain** tomorrow?"],["Sara","No, it **won't**. It**'ll be** sunny all week."],["Omar","Then I**'ll go** to the beach on Saturday!"]]},
+ {t:"future",n:"Future Continuous",f:"will be + V-ing",l:[
+  ["Sara","Can I call you tomorrow at ten?"],["Omar","Sorry, I**'ll be teaching** a class then."],["Sara","What about the evening?"],["Omar","I**'ll be driving** home at six, but after seven I**'ll be relaxing**."],["Sara","Perfect. **Will** you **be using** your laptop? I need help with my CV."]]},
+ {t:"future",n:"Future Perfect",f:"will have + V3",l:[
+  ["Omar","When will your new flat be ready?"],["Sara","The builders **will have finished** by March."],["Omar","That's fast! **Will** you **have moved** in by Ramadan?"],["Sara","I hope so. By then, we **will have bought** all the furniture."],["Omar","And you **won't have spent** all your money, I hope!"]]},
+ {t:"future",n:"Future Perfect Continuous",f:"will have been + V-ing",l:[
+  ["Sara","You've worked at that school for a long time."],["Omar","Yes. By September, I**'ll have been teaching** there for ten years."],["Sara","Amazing! And how long **will** you **have been living** in Cairo?"],["Omar","By next year, I**'ll have been living** here for fifteen years."],["Sara","You're a real Cairo person now!"]]}
+];
+const TIMECOL = {present:"var(--present)",past:"var(--past)",future:"var(--future)"};
+let cIdx = 0, cHide = "none";
+const cArOn = new Set();
+const fmt = t => esc(t).replace(/\*\*(.+?)\*\*/g,"<mark>$1</mark>");
+document.getElementById("cpick").innerHTML = ["present","past","future"].map(t =>
+  `<div class="cpick-row" style="--g:${TIMECOL[t]}"><b>${t[0].toUpperCase()+t.slice(1)}</b>${CONVS.map((c,i)=>c.t===t?`<button type="button" data-c="${i}" aria-pressed="false">${c.n.replace(/^(Present|Past|Future) /,"")}</button>`:"").join("")}</div>`).join("");
+function renderConv(){
+  const c = CONVS[cIdx], panel = document.getElementById("cpanel");
+  panel.style.setProperty("--g", TIMECOL[c.t]);
+  document.getElementById("cTime").textContent = `${c.t} · conversation ${cIdx+1} of 12`;
+  document.getElementById("cTitle").textContent = c.n;
+  document.getElementById("cFormula").textContent = c.f;
+  document.querySelectorAll("[data-c]").forEach(b => b.setAttribute("aria-pressed", +b.dataset.c===cIdx));
+  document.querySelectorAll("[data-hide]").forEach(b => b.setAttribute("aria-pressed", b.dataset.hide===cHide));
+  const showAr = cArOn.has(cIdx), arBtn = document.getElementById("cAr");
+  arBtn.setAttribute("aria-pressed", showAr);
+  arBtn.innerHTML = showAr ? '<span>Hide Arabic</span> <span class="ar">إخفاء الترجمة</span>' : '<span>Show Arabic</span> <span class="ar">عرض الترجمة</span>';
+  const arLine = i => showAr ? `<span class="bar-ar" lang="ar" dir="rtl">${esc(CONV_AR[cIdx][i])}</span>` : "";
+  document.getElementById("chat").innerHTML = c.l.map(([who,line],i) => cHide===who
+    ? `<button type="button" class="bubble ${who.toLowerCase()} hide"><small>${who}</small><span class="yt">Your turn: say it, then tap to check</span><span class="line">${fmt(line)}${arLine(i)}</span></button>`
+    : `<div class="bubble ${who.toLowerCase()}"><small>${who}</small><span>${fmt(line)}</span>${arLine(i)}</div>`).join("");
+  document.querySelectorAll("#chat .hide").forEach(b => b.addEventListener("click", () => {
+    const d = document.createElement("div"); d.className = b.className.replace(" hide",""); d.innerHTML = `<small>${b.querySelector("small").textContent}</small>` + b.querySelector(".line").innerHTML.replace(/^(.*?)(<span class="bar-ar"|$)/s, "<span>$1</span>$2"); b.replaceWith(d);
+  }));
+  document.getElementById("cPrev").disabled = cIdx===0;
+  document.getElementById("cNext").textContent = cIdx===11 ? "Back to the first tense" : "Next tense →";
+}
+document.querySelectorAll("[data-c]").forEach(b => b.addEventListener("click", () => { cIdx = +b.dataset.c; renderConv(); }));
+document.querySelectorAll("[data-hide]").forEach(b => b.addEventListener("click", () => { cHide = b.dataset.hide; renderConv(); }));
+document.getElementById("cAr").addEventListener("click", () => { cArOn.has(cIdx) ? cArOn.delete(cIdx) : cArOn.add(cIdx); renderConv(); });
+document.getElementById("cPrev").addEventListener("click", () => { if (cIdx>0){ cIdx--; renderConv(); } });
+document.getElementById("cNext").addEventListener("click", () => { cIdx = (cIdx+1)%12; renderConv(); });
+renderConv();
+
+// ===== Slang
+const SLANG = [
+ ["What's up?","everyday","Hello, how are you? / What's new?","Hey Ali, what's up? I haven't seen you for ages."],
+ ["Cool","everyday","Good, great, or OK.","You got the job? That's so cool!"],
+ ["Awesome","everyday","Very good, amazing.","The concert last night was awesome."],
+ ["Hang out","everyday","Spend free time together.","Do you want to hang out at the mall on Friday?"],
+ ["Chill (out)","everyday","Relax; calm down.","Let's just chill at home tonight."],
+ ["No worries","everyday","It's OK / You're welcome.","\"Sorry I'm late!\" \"No worries.\""],
+ ["Broke","everyday","Having no money.","I can't come to dinner. I'm broke until payday."],
+ ["My bad","everyday","Sorry, it was my mistake.","My bad, I sent you the wrong file."],
+ ["Grab a bite","everyday","Eat something quickly.","Let's grab a bite before the lesson."],
+ ["Gonna / Wanna","texting","Going to / Want to (spoken, informal).","I'm gonna call you later. Wanna come?"],
+ ["Kinda","texting","Kind of; a little.","I'm kinda tired today."],
+ ["Hit me up","texting","Contact me; message me.","Hit me up when you're free."],
+ ["I'm down","texting","I agree; I want to join.","\"Pizza tonight?\" \"I'm down!\""],
+ ["BRB","texting","Be right back (in chats).","BRB, someone's at the door."],
+ ["No cap","genz","No lie; I'm serious.","This is the best koshary in Cairo, no cap."],
+ ["Low-key","genz","A little, or secretly.","I low-key want to stay home tonight."],
+ ["Spill the tea","genz","Tell me the news or gossip.","You met him? Come on, spill the tea!"],
+ ["Ghost","genz","Suddenly stop replying to someone.","He ghosted me after our first meeting."],
+ ["Vibe","genz","A feeling or atmosphere.","I love the vibe of this café."],
+ ["Slay","genz","Do something really well.","You slayed that presentation!"]
+];
+const SCOL = {everyday:"var(--present)",texting:"var(--sky)",genz:"var(--pink)"}, SNAME = {everyday:"Everyday",texting:"Texting & speech",genz:"Young people"};
+const arBox = A => `<button class="ar-toggle" type="button" aria-expanded="false" data-artoggle><span>Show Arabic</span> <span class="ar">عرض الترجمة</span></button><div class="ar-box" lang="ar" dir="rtl" hidden><p><b>المعنى:</b> ${esc(A[0])}</p><p><b>مثال:</b> ${esc(A[1])}</p></div>`;
+document.getElementById("sgrid").innerHTML = SLANG.map(([w,t,m,e],k) => `<article class="sc" data-st="${t}" style="--g:${SCOL[t]}"><span class="stype">${SNAME[t]}</span><h3>${esc(w)}</h3><p class="smean">${esc(m)}</p><p class="sex">${esc(e)}</p>${arBox(SLANG_AR[k])}</article>`).join("");
+document.querySelectorAll("[data-s]").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("[data-s]").forEach(x => x.setAttribute("aria-pressed", x===b));
+  document.querySelectorAll("#sgrid .sc").forEach(c => c.hidden = b.dataset.s!=="all" && c.dataset.st!==b.dataset.s);
+}));
+
+// ===== Idioms
+const IDIOMS = [
+ ["A piece of cake","Very easy.","The test was a piece of cake. I finished in ten minutes."],
+ ["Break the ice","Start a conversation and help people feel relaxed.","The teacher told a joke to break the ice on the first day."],
+ ["Hit the books","Study hard.","My exams start next week, so I need to hit the books."],
+ ["Under the weather","Feeling a little ill.","I'm staying home today. I'm a bit under the weather."],
+ ["Cost an arm and a leg","Be very expensive.","That new phone costs an arm and a leg!"],
+ ["Once in a blue moon","Very rarely.","My cousin lives abroad, so I see him once in a blue moon."],
+ ["Kill two birds with one stone","Do two things with one action.","I'll visit my aunt and buy books in Alexandria: two birds with one stone.","ضرب عصفورين بحجر واحد"],
+ ["Let the cat out of the bag","Tell a secret by mistake.","It was a surprise party, but my brother let the cat out of the bag."],
+ ["Call it a day","Stop working for today.","We've done a lot. Let's call it a day."],
+ ["Hit the nail on the head","Say exactly the right thing.","You hit the nail on the head: the problem is time."],
+ ["On cloud nine","Extremely happy.","She's been on cloud nine since she passed IELTS."],
+ ["The ball is in your court","It's your turn to decide or act.","I've made my offer. Now the ball is in your court."],
+ ["Bite off more than you can chew","Try to do more than you can manage.","Three courses and a full-time job? Don't bite off more than you can chew."],
+ ["Get cold feet","Become too nervous to do something you planned.","He got cold feet just before his speech."],
+ ["Spill the beans","Tell secret information.","Come on, spill the beans! Who's getting engaged?"],
+ ["When pigs fly","Something that will never happen.","He'll clean his room when pigs fly!"],
+ ["Better late than never","It's better to do something late than not at all.","You started learning English at 40? Better late than never!"],
+ ["Practice makes perfect","You get better by doing something again and again.","Keep speaking every day. Practice makes perfect."]
+];
+const ICOLS = ["var(--future)","var(--past)","var(--present)","var(--sky)","var(--pink)"];
+const igrid = document.getElementById("igrid");
+igrid.innerHTML = IDIOMS.map(([i,m,e,ar],k) => `<article class="ic" style="--g:${ICOLS[k%5]}" tabindex="-1"><h3>${esc(i)}</h3><div class="reveal"><p class="imean">${esc(m)}</p><p class="iex">"${esc(e)}"</p>${arBox(IDIOM_AR[k])}</div></article>`).join("");
+const iToggle = document.getElementById("idiomToggle");
+iToggle.addEventListener("click", () => {
+  const on = !igrid.classList.contains("quiz-on");
+  igrid.classList.toggle("quiz-on", on);
+  igrid.querySelectorAll(".ic").forEach(c => { c.classList.remove("open"); on ? c.setAttribute("tabindex","0") : c.setAttribute("tabindex","-1"); });
+  iToggle.setAttribute("aria-pressed", on);
+  iToggle.textContent = on ? "Show all meanings" : "Hide meanings: test yourself";
+  document.getElementById("idiomHint").textContent = on ? "Guess the meaning, then tap the card." : "";
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-artoggle]"); if (!b) return;
+  const card = b.closest(".ic"); if (card && igrid.classList.contains("quiz-on") && !card.classList.contains("open")) return;
+  const box = b.nextElementSibling, open = box.hidden;
+  box.hidden = !open; b.setAttribute("aria-expanded", open);
+  b.innerHTML = open ? '<span>Hide Arabic</span> <span class="ar">إخفاء الترجمة</span>' : '<span>Show Arabic</span> <span class="ar">عرض الترجمة</span>';
+});
+igrid.addEventListener("click", e => { const c = e.target.closest(".ic"); if (c && igrid.classList.contains("quiz-on")) c.classList.add("open"); });
+igrid.addEventListener("keydown", e => { const c = e.target.closest(".ic"); if (c && (e.key==="Enter"||e.key===" ") && igrid.classList.contains("quiz-on")){ e.preventDefault(); c.classList.add("open"); } });
+</script>
 </body></html>
