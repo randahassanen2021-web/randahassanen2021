@@ -1,12 +1,10 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Dr. Randa's English Family</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KRW5JNQQ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+<meta name="description" content="Learn English with Dr. Randa Hassanen: the 12 tenses with 20 examples each, 170 irregular verbs, prefixes and suffixes, conversations, slang, idioms and a free level test with 5 versions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Cairo:wght@500;700&display=swap">
@@ -327,8 +325,45 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .result .actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.btn,.opt{transition:transform .15s,border-color .15s}.btn:hover{transform:translateY(-2px)}}
 @media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+
+/* extra examples */
+.more{border:1.5px solid color-mix(in srgb,var(--g) 40%,transparent);border-radius:14px;background:color-mix(in srgb,var(--g) 5%,var(--surface))}
+.more summary{cursor:pointer;font-weight:700;padding:12px 16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--g)}
+.more-in{padding:0 16px 16px;display:grid;gap:12px}
+.ex2{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ex2 li{display:grid;grid-template-columns:28px 1fr;gap:8px;align-items:baseline}
+.ex2 .mk{font-weight:800;color:var(--g);text-align:center}
+.more .bar-ar{display:none}
+.more.arshow .bar-ar{display:block}
+/* ===== Prefixes & Suffixes (advanced) ===== */
+#affixes .aftools{display:grid;gap:14px;margin-bottom:22px}
+#affixes .afsearch{width:100%;max-width:420px;padding:12px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit}
+#affixes .affilters{display:flex;flex-wrap:wrap;gap:8px}
+#affixes .aftab{font:inherit;font-weight:600;font-size:.9rem;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+#affixes .aftab[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+#affixes .afgrid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+#affixes .afc{background:var(--surface);border:1.5px solid var(--line);border-top:5px solid var(--c,var(--sky));border-radius:16px;padding:16px;min-width:0;display:grid;gap:10px;align-content:start}
+#affixes .afc-h{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#affixes .afc-k{font-size:1.5rem;font-weight:800;color:var(--c,var(--sky));font-family:Georgia,serif}
+#affixes .afc-m{font-weight:600;flex:1;min-width:120px}
+#affixes .afc-ar{direction:rtl;text-align:right;color:var(--muted);font-size:.95rem}
+#affixes .afc-g{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+#affixes .afc-n{font-size:.88rem;color:var(--muted);margin:0}
+#affixes .afw2{display:flex;flex-wrap:wrap;gap:8px}
+#affixes .afw2 button{font:inherit;padding:6px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg,var(--surface));color:var(--ink);cursor:pointer;text-align:left}
+#affixes .afw2 button:hover{border-color:var(--c,var(--sky))}
+#affixes .afw2 i{font-style:normal;font-weight:800;color:var(--c,var(--sky))}
+#affixes .afw2 small{display:block;color:var(--muted);font-size:.75rem}
+#affixes .afquiz{margin-top:36px;background:var(--surface);border:1.5px solid var(--line);border-radius:20px;padding:22px;max-width:720px}
+#affixes .afquiz h3{margin:0 0 6px}
+#affixes .afq-q{font-size:1.15rem;font-weight:700;margin:14px 0}
+#affixes .afq-o{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+#affixes .afq-o button{font:inherit;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+#affixes .afq-o button.ok{background:#1f9d55;color:#fff;border-color:#1f9d55}
+#affixes .afq-o button.no{background:#d64545;color:#fff;border-color:#d64545}
+#affixes .afq-s{display:inline-block;margin-top:12px;padding:10px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--surface);font:inherit;font-weight:700;cursor:pointer}
+#affixes .afq-x{color:var(--muted);font-size:.92rem;margin-top:10px;min-height:1.4em}
 </style>
-</head><body>
 
 <header>
   <div class="wrap nav">
@@ -339,6 +374,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <li><a href="#conversations">Conversations</a></li>
       <li><a href="#slang">Slang</a></li>
       <li><a href="#idioms">Idioms</a></li>
+      <li><a href="#affixes">Prefixes &amp; Suffixes</a></li>
       <li><a href="#levels">Level test</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -373,7 +409,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="wrap">
       <div><b>12</b><span>English tenses explained</span></div>
       <div><b>6</b><span>CEFR levels, A1 to C2</span></div>
-      <div><b>20</b><span>question level test</span></div>
+      <div><b>5</b><span>level test versions (20 questions each)</span></div>
       <div><b>1</b><span>free trial lesson</span></div>
     </div>
   </div>
@@ -385,6 +421,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <a href="#conversations" style="--c:var(--past)">Conversations</a>
       <a href="#conditionals" style="--c:var(--future)">Conditionals</a>
       <a href="#verbs" style="--c:var(--sky)">Irregular verbs</a>
+      <a href="#affixes" style="--c:var(--pink)">Prefixes &amp; suffixes</a>
       <a href="#mistakes" style="--c:var(--sun)">Common mistakes</a>
       <a href="#pronunciation" style="--c:var(--pink)">Pronunciation</a>
       <a href="#slang" style="--c:var(--present)">Slang</a>
@@ -415,7 +452,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="head">
         <p class="eyebrow">Grammar guide</p>
         <h2>The 12 English tenses, made simple</h2>
-        <p>English has three times (past, present, future) and four forms of each: simple, continuous, perfect and perfect continuous. Start with the table, then open each tense for the rule, examples and a tip for Arabic speakers.</p>
+        <p>English has three times (past, present, future) and four forms of each: simple, continuous, perfect and perfect continuous. Start with the table, then open each tense for the rule, examples and a tip for Arabic speakers. Every tense also has 20 extra examples (positive, negative and questions) with Arabic translation.</p>
       </div>
 
       <div class="matrix-wrap" tabindex="0" aria-label="Tense overview table">
@@ -513,6 +550,24 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     </div>
   </section>
 
+  <section id="affixes">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" style="color:var(--pink)">Word building</p>
+        <h2>Prefixes and suffixes</h2>
+        <p>Learn the word parts that build advanced vocabulary. A prefix goes at the start of a word; a suffix goes at the end and often changes the word class (noun, verb, adjective, adverb). Tap any word to hear it, or search in English or Arabic.</p>
+      </div>
+      <div class="aftools">
+        <label for="afsearch" class="sr">Search prefixes and suffixes</label>
+        <input id="afsearch" class="afsearch" type="search" placeholder="Search: un-, -tion, ضد, happy…" autocomplete="off">
+        <div class="affilters" id="affilters" role="group" aria-label="Filter"></div>
+      </div>
+      <div class="afgrid2" id="afgrid"></div>
+      <p class="hint" id="afcount" aria-live="polite"></p>
+      <div class="afquiz" id="afquiz"></div>
+    </div>
+  </section>
+
   <section id="mistakes" class="mistakes">
     <div class="wrap">
       <div class="head">
@@ -581,7 +636,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="head">
         <p class="eyebrow" style="color:var(--sun)">Level test</p>
         <h2>What is your English level?</h2>
-        <p>Answer 20 quick grammar questions and get your level on the international CEFR scale, from A1 to C2. It takes about 5 minutes.</p>
+        <p>Answer 20 quick grammar questions and get your level on the international CEFR scale, from A1 to C2. It takes about 5 minutes. There are 5 different versions of the test, so each time you try, you get new questions.</p>
       </div>
       <div class="ladder" role="list">
         <div class="step" role="listitem"><b>A1</b><span>Beginner</span></div>
@@ -753,6 +808,274 @@ const TENSES = {
      tip:"Use it to talk about anniversaries and milestones: \"Next month we'll have been living here for a year.\""}
   ]}
 };
+// ===== 20 extra examples for every tense: "mark|English|Arabic" (+ positive, - negative, ? question)
+const MORE = {
+"Present Simple":[
+"+|I get up at six o'clock every morning.|أستيقظ في السادسة صباحًا كل يوم.",
+"+|She works in a hospital.|هي تعمل في مستشفى.",
+"+|The sun rises in the east.|الشمس تشرق من الشرق.",
+"+|We usually eat dinner at eight.|عادةً نتناول العشاء في الثامنة.",
+"+|My brother plays football on Fridays.|أخي يلعب كرة القدم أيام الجمعة.",
+"+|Water boils at 100 degrees.|الماء يغلي عند 100 درجة.",
+"+|They live near the sea.|هم يعيشون بالقرب من البحر.",
+"+|He always drinks tea after lunch.|هو دائمًا يشرب الشاي بعد الغداء.",
+"-|I don't like spicy food.|لا أحب الطعام الحار.",
+"-|She doesn't drive to work.|هي لا تقود السيارة إلى العمل.",
+"-|We don't have classes on Saturday.|ليس لدينا حصص يوم السبت.",
+"-|He doesn't speak French.|هو لا يتحدث الفرنسية.",
+"-|The shops don't open on Fridays.|المحلات لا تفتح أيام الجمعة.",
+"-|It never snows in Cairo.|لا تثلج أبدًا في القاهرة.",
+"?|Do you like coffee?|هل تحب القهوة؟",
+"?|Does she study at night?|هل هي تذاكر في الليل؟",
+"?|What time does the train leave?|في أي ساعة يغادر القطار؟",
+"?|Where do they work?|أين يعملون؟",
+"?|How often does he visit his grandparents?|كم مرة يزور جديه؟",
+"?|Why do you wake up so early?|لماذا تستيقظ مبكرًا هكذا؟"],
+"Present Continuous":[
+"+|I am reading a book now.|أنا أقرأ كتابًا الآن.",
+"+|She is cooking dinner in the kitchen.|هي تطبخ العشاء في المطبخ.",
+"+|The children are playing in the park.|الأطفال يلعبون في الحديقة.",
+"+|It is raining outside.|إنها تمطر في الخارج.",
+"+|We are learning English this year.|نحن نتعلم الإنجليزية هذا العام.",
+"+|He is talking on the phone.|هو يتحدث في الهاتف.",
+"+|They are building a new school in our street.|هم يبنون مدرسة جديدة في شارعنا.",
+"+|I am meeting my teacher tomorrow.|سأقابل معلمتي غدًا (خطة محددة).",
+"-|I am not sleeping.|أنا لا أنام.",
+"-|He isn't listening to me.|هو لا يستمع إليّ.",
+"-|The students aren't using their phones.|الطلاب لا يستخدمون هواتفهم.",
+"-|She isn't working today.|هي لا تعمل اليوم.",
+"-|We aren't watching TV right now.|نحن لا نشاهد التلفزيون الآن.",
+"-|It isn't getting better.|الأمر لا يتحسن.",
+"?|Are you studying now?|هل تذاكر الآن؟",
+"?|Is he coming to the party?|هل هو قادم إلى الحفلة؟",
+"?|What are you doing?|ماذا تفعل؟",
+"?|Where is she going?|إلى أين هي ذاهبة؟",
+"?|Why are they laughing?|لماذا يضحكون؟",
+"?|Who are you talking to?|مع من تتحدث؟"],
+"Present Perfect":[
+"+|I have visited Luxor three times.|زرت الأقصر ثلاث مرات.",
+"+|She has finished her homework.|هي أنهت واجبها.",
+"+|We have lived here since 2018.|نحن نعيش هنا منذ 2018.",
+"+|He has just left the office.|هو غادر المكتب للتو.",
+"+|They have already eaten lunch.|هم تناولوا الغداء بالفعل.",
+"+|I have lost my keys.|أضعت مفاتيحي.",
+"+|My sister has learned to drive.|أختي تعلمت القيادة.",
+"+|It has been a long day.|كان يومًا طويلًا.",
+"-|I haven't seen that film.|لم أشاهد ذلك الفيلم.",
+"-|She hasn't called me yet.|هي لم تتصل بي بعد.",
+"-|We haven't met before.|لم نتقابل من قبل.",
+"-|He hasn't eaten anything today.|هو لم يأكل شيئًا اليوم.",
+"-|They haven't arrived yet.|هم لم يصلوا بعد.",
+"-|I have never been to Paris.|لم أذهب إلى باريس أبدًا.",
+"?|Have you ever ridden a camel?|هل ركبت جملًا من قبل؟",
+"?|Has she done the shopping?|هل قامت بالتسوق؟",
+"?|How many books have you read this year?|كم كتابًا قرأت هذا العام؟",
+"?|Where have you been?|أين كنت؟",
+"?|Have they finished the project?|هل أنهوا المشروع؟",
+"?|How long has he worked here?|منذ متى يعمل هنا؟"],
+"Present Perfect Continuous":[
+"+|I have been studying for three hours.|أنا أذاكر منذ ثلاث ساعات.",
+"+|She has been working here since January.|هي تعمل هنا منذ يناير.",
+"+|It has been raining all day.|إنها تمطر طوال اليوم.",
+"+|We have been waiting for the bus for twenty minutes.|ننتظر الحافلة منذ عشرين دقيقة.",
+"+|He has been learning English for two years.|هو يتعلم الإنجليزية منذ سنتين.",
+"+|They have been playing football since morning.|هم يلعبون كرة القدم منذ الصباح.",
+"+|I have been feeling tired lately.|أشعر بالتعب مؤخرًا.",
+"+|My mother has been cooking all afternoon.|أمي تطبخ طوال بعد الظهر.",
+"-|I haven't been sleeping well.|لم أكن أنام جيدًا.",
+"-|She hasn't been feeling well this week.|هي لا تشعر بتحسن هذا الأسبوع.",
+"-|They haven't been working hard.|هم لم يعملوا بجد.",
+"-|He hasn't been answering my calls.|هو لا يرد على مكالماتي.",
+"-|We haven't been exercising much recently.|لم نكن نتمرن كثيرًا مؤخرًا.",
+"-|It hasn't been snowing today.|لم تكن تثلج اليوم.",
+"?|How long have you been living here?|منذ متى وأنت تعيش هنا؟",
+"?|Have you been crying?|هل كنت تبكين؟",
+"?|What have you been doing all day?|ماذا كنت تفعل طوال اليوم؟",
+"?|Has he been studying for the exam?|هل كان يذاكر للامتحان؟",
+"?|Why have they been arguing?|لماذا كانوا يتجادلون؟",
+"?|How long has she been waiting?|منذ متى وهي تنتظر؟"],
+"Past Simple":[
+"+|I visited my grandmother yesterday.|زرت جدتي أمس.",
+"+|She bought a new dress last week.|اشترت فستانًا جديدًا الأسبوع الماضي.",
+"+|We watched a film last night.|شاهدنا فيلمًا ليلة أمس.",
+"+|He went to Alexandria in 2019.|ذهب إلى الإسكندرية عام 2019.",
+"+|They played football after school.|لعبوا كرة القدم بعد المدرسة.",
+"+|I woke up late this morning.|استيقظت متأخرًا هذا الصباح.",
+"+|The film started at eight.|بدأ الفيلم في الثامنة.",
+"+|My father built this house in 1995.|بنى والدي هذا البيت عام 1995.",
+"-|I didn't sleep well last night.|لم أنم جيدًا الليلة الماضية.",
+"-|She didn't come to class yesterday.|لم تأتِ إلى الحصة أمس.",
+"-|We didn't see the match.|لم نشاهد المباراة.",
+"-|He didn't call me back.|لم يتصل بي ثانية.",
+"-|They didn't have enough time.|لم يكن لديهم وقت كافٍ.",
+"-|It didn't rain last month.|لم تمطر الشهر الماضي.",
+"?|Did you enjoy the trip?|هل استمتعت بالرحلة؟",
+"?|Did she finish her homework?|هل أنهت واجبها؟",
+"?|Where did you go on holiday?|أين ذهبت في الإجازة؟",
+"?|What did he say?|ماذا قال؟",
+"?|When did they arrive?|متى وصلوا؟",
+"?|Why did you leave early?|لماذا غادرت مبكرًا؟"],
+"Past Continuous":[
+"+|I was sleeping when the phone rang.|كنت نائمًا عندما رنّ الهاتف.",
+"+|She was cooking dinner at seven o'clock.|كانت تطبخ العشاء في السابعة.",
+"+|They were playing in the garden all afternoon.|كانوا يلعبون في الحديقة طوال بعد الظهر.",
+"+|It was raining when we left.|كانت تمطر عندما غادرنا.",
+"+|We were watching TV while Mum was cooking.|كنا نشاهد التلفزيون بينما كانت أمي تطبخ.",
+"+|He was driving too fast.|كان يقود بسرعة كبيرة.",
+"+|The students were talking during the lesson.|كان الطلاب يتحدثون أثناء الحصة.",
+"+|I was walking home when I saw an accident.|كنت أمشي إلى البيت عندما رأيت حادثًا.",
+"-|I wasn't listening to the teacher.|لم أكن أستمع إلى المعلمة.",
+"-|She wasn't wearing a coat.|لم تكن ترتدي معطفًا.",
+"-|They weren't working yesterday evening.|لم يكونوا يعملون مساء أمس.",
+"-|We weren't expecting visitors.|لم نكن نتوقع زوارًا.",
+"-|He wasn't paying attention.|لم يكن منتبهًا.",
+"-|It wasn't snowing at that time.|لم تكن تثلج في ذلك الوقت.",
+"?|What were you doing at eight o'clock?|ماذا كنت تفعل في الثامنة؟",
+"?|Was she studying when you arrived?|هل كانت تذاكر عندما وصلت؟",
+"?|Were they waiting for us?|هل كانوا ينتظروننا؟",
+"?|Where were you going?|إلى أين كنت ذاهبًا؟",
+"?|Why was he crying?|لماذا كان يبكي؟",
+"?|Who were you talking to?|مع من كنت تتحدث؟"],
+"Past Perfect":[
+"+|The film had started when we arrived.|كان الفيلم قد بدأ عندما وصلنا.",
+"+|She had already left when I called.|كانت قد غادرت بالفعل عندما اتصلت.",
+"+|I had finished my homework before dinner.|كنت قد أنهيت واجبي قبل العشاء.",
+"+|They had lived in Cairo before they moved to Dubai.|كانوا قد عاشوا في القاهرة قبل أن ينتقلوا إلى دبي.",
+"+|He had never seen snow before that trip.|لم يكن قد رأى الثلج قبل تلك الرحلة.",
+"+|We had eaten, so we weren't hungry.|كنا قد أكلنا، لذلك لم نكن جائعين.",
+"+|After she had read the book, she returned it.|بعد أن قرأت الكتاب، أعادته.",
+"+|The bus had gone by the time I got there.|كانت الحافلة قد رحلت عندما وصلت.",
+"-|I hadn't met her before the party.|لم أكن قد قابلتها قبل الحفلة.",
+"-|She hadn't finished when the bell rang.|لم تكن قد انتهت عندما رنّ الجرس.",
+"-|They hadn't eaten anything all day.|لم يكونوا قد أكلوا شيئًا طوال اليوم.",
+"-|He hadn't studied, so he failed the test.|لم يكن قد ذاكر، لذلك رسب في الاختبار.",
+"-|We hadn't heard the news.|لم نكن قد سمعنا الخبر.",
+"-|The shop hadn't opened yet.|لم يكن المحل قد فتح بعد.",
+"?|Had you eaten before you came?|هل كنت قد أكلت قبل أن تأتي؟",
+"?|Had she seen the film before?|هل كانت قد شاهدت الفيلم من قبل؟",
+"?|What had happened before the police arrived?|ماذا كان قد حدث قبل وصول الشرطة؟",
+"?|Where had they gone?|أين كانوا قد ذهبوا؟",
+"?|Why had he left so early?|لماذا كان قد غادر مبكرًا هكذا؟",
+"?|Had the lesson started when you got there?|هل كانت الحصة قد بدأت عندما وصلت؟"],
+"Past Perfect Continuous":[
+"+|I had been waiting for an hour when she arrived.|كنت أنتظر منذ ساعة عندما وصلت.",
+"+|She had been working all day, so she was tired.|كانت تعمل طوال اليوم، لذلك كانت متعبة.",
+"+|They had been playing for two hours before it rained.|كانوا يلعبون منذ ساعتين قبل أن تمطر.",
+"+|His eyes were red because he had been crying.|كانت عيناه حمراوين لأنه كان يبكي.",
+"+|We had been driving for six hours when we stopped.|كنا نقود منذ ست ساعات عندما توقفنا.",
+"+|The ground was wet because it had been raining.|كانت الأرض مبتلة لأنها كانت تمطر.",
+"+|He had been studying English for years before he moved abroad.|كان يدرس الإنجليزية منذ سنوات قبل أن يسافر للخارج.",
+"+|I had been living in Cairo for ten years when I got married.|كنت أعيش في القاهرة منذ عشر سنوات عندما تزوجت.",
+"-|I hadn't been sleeping well before the exam.|لم أكن أنام جيدًا قبل الامتحان.",
+"-|She hadn't been feeling well for days.|لم تكن تشعر بتحسن منذ أيام.",
+"-|They hadn't been waiting long when the bus came.|لم يكونوا ينتظرون طويلًا عندما جاءت الحافلة.",
+"-|He hadn't been working there long.|لم يكن يعمل هناك منذ فترة طويلة.",
+"-|We hadn't been paying attention.|لم نكن منتبهين.",
+"-|It hadn't been snowing before midnight.|لم تكن تثلج قبل منتصف الليل.",
+"?|How long had you been waiting?|منذ متى كنت تنتظر؟",
+"?|Had she been crying?|هل كانت تبكي؟",
+"?|What had they been doing before the teacher came?|ماذا كانوا يفعلون قبل أن تأتي المعلمة؟",
+"?|Had he been working all night?|هل كان يعمل طوال الليل؟",
+"?|Why had you been running?|لماذا كنت تركض؟",
+"?|How long had it been raining when you left?|منذ متى كانت تمطر عندما غادرت؟"],
+"Future Simple":[
+"+|I will call you tomorrow.|سأتصل بك غدًا.",
+"+|It will be sunny this weekend.|سيكون الطقس مشمسًا في نهاية الأسبوع.",
+"+|She will help us with the project.|ستساعدنا في المشروع.",
+"+|We will visit Aswan next month.|سنزور أسوان الشهر القادم.",
+"+|I think he will pass the exam.|أعتقد أنه سينجح في الامتحان.",
+"+|They will arrive at six o'clock.|سيصلون في السادسة.",
+"+|Don't worry, I'll carry your bag.|لا تقلق، سأحمل حقيبتك.",
+"+|The meeting will start at ten.|سيبدأ الاجتماع في العاشرة.",
+"-|I won't forget your birthday.|لن أنسى عيد ميلادك.",
+"-|She won't be late.|لن تتأخر.",
+"-|We won't go out if it rains.|لن نخرج إذا أمطرت.",
+"-|He won't tell anyone.|لن يخبر أحدًا.",
+"-|They won't finish before Friday.|لن ينتهوا قبل الجمعة.",
+"-|It won't take long.|لن يستغرق وقتًا طويلًا.",
+"?|Will you help me?|هل ستساعدني؟",
+"?|Will it rain tomorrow?|هل ستمطر غدًا؟",
+"?|What will you do after school?|ماذا ستفعل بعد المدرسة؟",
+"?|When will she come back?|متى ستعود؟",
+"?|Where will they live?|أين سيعيشون؟",
+"?|Who will win the match?|من سيفوز بالمباراة؟"],
+"Future Continuous":[
+"+|This time tomorrow, I will be flying to Dubai.|في مثل هذا الوقت غدًا سأكون على متن الطائرة إلى دبي.",
+"+|She will be studying at eight tonight.|ستكون تذاكر في الثامنة الليلة.",
+"+|We will be waiting for you at the station.|سنكون في انتظارك في المحطة.",
+"+|They will be playing football all afternoon.|سيكونون يلعبون كرة القدم طوال بعد الظهر.",
+"+|At noon tomorrow, he will be sitting an exam.|ظهر غد سيكون في امتحان.",
+"+|I will be working late on Thursday.|سأكون أعمل حتى وقت متأخر يوم الخميس.",
+"+|Next summer, we will be swimming in the sea.|الصيف القادم سنكون نسبح في البحر.",
+"+|The kids will be sleeping when you arrive.|سيكون الأطفال نائمين عندما تصل.",
+"-|I won't be working on Friday.|لن أكون أعمل يوم الجمعة.",
+"-|She won't be using her car tonight.|لن تكون تستخدم سيارتها الليلة.",
+"-|We won't be sleeping at midnight.|لن نكون نائمين عند منتصف الليل.",
+"-|He won't be watching TV this evening.|لن يكون يشاهد التلفزيون هذا المساء.",
+"-|They won't be travelling next week.|لن يكونوا مسافرين الأسبوع القادم.",
+"-|It won't be raining in the morning.|لن تكون تمطر في الصباح.",
+"?|Will you be using the computer tonight?|هل ستكون تستخدم الحاسوب الليلة؟",
+"?|Will she be joining us for dinner?|هل ستنضم إلينا على العشاء؟",
+"?|What will you be doing at 9 pm?|ماذا ستكون تفعل في التاسعة مساءً؟",
+"?|Where will they be staying?|أين سيكونون مقيمين؟",
+"?|Will he be driving to work tomorrow?|هل سيكون يقود إلى العمل غدًا؟",
+"?|How long will you be studying tonight?|كم من الوقت ستكون تذاكر الليلة؟"],
+"Future Perfect":[
+"+|By 2030, I will have graduated.|بحلول 2030 سأكون قد تخرجت.",
+"+|She will have finished the report by Monday.|ستكون قد أنهت التقرير بحلول يوم الاثنين.",
+"+|By the time you arrive, we will have eaten.|بحلول وصولك سنكون قد أكلنا.",
+"+|They will have built the bridge by next year.|سيكونون قد بنوا الجسر بحلول العام القادم.",
+"+|He will have left before noon.|سيكون قد غادر قبل الظهر.",
+"+|By next month, I will have saved enough money.|بحلول الشهر القادم سأكون قد ادخرت مبلغًا كافيًا.",
+"+|In June, we will have lived here for ten years.|في يونيو سنكون قد عشنا هنا عشر سنوات.",
+"+|The film will have ended by ten o'clock.|سيكون الفيلم قد انتهى بحلول العاشرة.",
+"-|I won't have finished by Friday.|لن أكون قد انتهيت بحلول الجمعة.",
+"-|She won't have arrived before eight.|لن تكون قد وصلت قبل الثامنة.",
+"-|They won't have decided by then.|لن يكونوا قد قرروا بحلول ذلك الوقت.",
+"-|He won't have read the book by tomorrow.|لن يكون قد قرأ الكتاب بحلول الغد.",
+"-|We won't have cleaned the house by the time they come.|لن نكون قد نظفنا البيت عندما يأتون.",
+"-|The shop won't have opened by seven.|لن يكون المحل قد فتح بحلول السابعة.",
+"?|Will you have finished by six?|هل ستكون قد انتهيت بحلول السادسة؟",
+"?|Will she have graduated by 2028?|هل ستكون قد تخرجت بحلول 2028؟",
+"?|What will you have done by the end of the year?|ماذا ستكون قد أنجزت بنهاية العام؟",
+"?|Will they have arrived before us?|هل سيكونون قد وصلوا قبلنا؟",
+"?|How many pages will he have written by tonight?|كم صفحة سيكون قد كتب بحلول الليلة؟",
+"?|Where will you have gone by then?|إلى أين ستكون قد ذهبت بحلول ذلك الوقت؟"],
+"Future Perfect Continuous":[
+"+|By June, I will have been teaching for ten years.|بحلول يونيو سأكون أعمل في التدريس منذ عشر سنوات.",
+"+|Next month, we will have been living here for a year.|الشهر القادم سنكون قد أمضينا عامًا نعيش هنا.",
+"+|By five o'clock, she will have been studying for six hours.|بحلول الخامسة ستكون تذاكر منذ ست ساعات.",
+"+|By 2030, he will have been working here for twenty years.|بحلول 2030 سيكون يعمل هنا منذ عشرين عامًا.",
+"+|By the time you arrive, I will have been waiting for an hour.|عندما تصل سأكون أنتظر منذ ساعة.",
+"+|In December, they will have been married for five years.|في ديسمبر سيكون قد مضى على زواجهما خمس سنوات.",
+"+|By tonight, we will have been travelling for ten hours.|بحلول الليلة سنكون مسافرين منذ عشر ساعات.",
+"+|By next week, I will have been learning English for a year.|بحلول الأسبوع القادم سأكون أتعلم الإنجليزية منذ عام.",
+"-|I won't have been working here long by then.|لن أكون أعمل هنا منذ وقت طويل بحلول ذلك الوقت.",
+"-|She won't have been sleeping for more than an hour.|لن تكون نائمة لأكثر من ساعة.",
+"-|They won't have been playing for long.|لن يكونوا يلعبون منذ وقت طويل.",
+"-|He won't have been living abroad for ten years yet.|لن يكون قد أمضى عشر سنوات يعيش في الخارج بعد.",
+"-|We won't have been waiting that long.|لن نكون ننتظر كل هذا الوقت.",
+"-|It won't have been raining all day.|لن تكون تمطر طوال اليوم.",
+"?|How long will you have been studying by June?|منذ متى ستكون تدرس بحلول يونيو؟",
+"?|Will she have been working here for a year by then?|هل ستكون تعمل هنا منذ عام بحلول ذلك الوقت؟",
+"?|How long will they have been travelling when they land?|منذ متى سيكونون مسافرين عندما يهبطون؟",
+"?|Will he have been running for an hour by six?|هل سيكون يركض منذ ساعة بحلول السادسة؟",
+"?|How long will we have been waiting by then?|منذ متى سنكون ننتظر بحلول ذلك الوقت؟",
+"?|What will you have been doing all day?|ماذا ستكون تفعل طوال اليوم؟"]
+};
+const moreHTML = n => {
+  const L = MORE[n]; if (!L) return "";
+  return `<details class="more"><summary><span>${L.length} more examples</span><span class="ar">${L.length} مثالًا إضافيًا</span></summary><div class="more-in">
+    <p class="hint">+ positive · − negative · ? question</p>
+    <button class="ar-toggle" type="button" data-armore aria-pressed="false"><span>Show Arabic</span> <span class="ar">عرض الترجمة</span></button>
+    <ul class="ex2">${L.map(s => { const [k, e, a] = s.split("|"); return `<li><span class="mk">${k === "-" ? "−" : k}</span><div>${esc(e)}<span class="bar-ar" lang="ar">${esc(a)}</span></div></li>`; }).join("")}</ul></div></details>`;
+};
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-armore]"); if (!b) return;
+  const d = b.closest(".more"), on = d.classList.toggle("arshow");
+  b.setAttribute("aria-pressed", on); b.firstElementChild.textContent = on ? "Hide Arabic" : "Show Arabic";
+});
+
 const marks = ["+","−","?"];
 const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 document.getElementById("tenseGroups").innerHTML = ["present","past","future"].map(k => {
@@ -768,6 +1091,7 @@ document.getElementById("tenseGroups").innerHTML = ["present","past","future"].m
           <ul class="ex">${t.ex.map((e,i)=>`<li><span aria-label="${["positive","negative","question"][i]}">${marks[i]}</span>${esc(e)}</li>`).join("")}</ul>
           <div class="signals">${t.sig.map(s=>`<span>${esc(s)}</span>`).join("")}</div>
           <p class="tip"><b>Tip for Arabic speakers</b>${esc(t.tip)}</p>
+          ${moreHTML(t.n)}
         </div>
       </article>`).join("")}
     </div></div>`;
@@ -779,7 +1103,7 @@ document.querySelectorAll(".tab").forEach(btn => btn.addEventListener("click", (
 }));
 
 // ===== Level test (questions go from A1 to C2)
-const QUESTIONS = [
+const TEST_A = [
   {q:"She ___ a teacher.",o:["are","is","am","be"],a:1},
   {q:"I ___ coffee every morning.",o:["drinks","drinking","drink","am drink"],a:2},
   {q:"___ you like football?",o:["Do","Does","Are","Is"],a:0},
@@ -801,6 +1125,112 @@ const QUESTIONS = [
   {q:"___ you need any help, please let me know.",o:["Would","Were","Should","Had"],a:2},
   {q:"It's high time you ___ a decision.",o:["make","will make","have made","made"],a:3}
 ];
+// ===== Four more versions of the level test (B–E). Version A is the original test. Each version has 20 questions, easy to hard.
+const TEST_B = [
+  {q:"My name ___ Sara.",o:["am","is","are","be"],a:1},
+  {q:"They ___ from Egypt.",o:["is","am","are","be"],a:2},
+  {q:"I ___ a brother and a sister.",o:["have","has","am","is"],a:0},
+  {q:"He ___ to school by bus every day.",o:["go","goes","going","is go"],a:1},
+  {q:"We ___ TV at the moment.",o:["watch","are watching","watches","watched"],a:1},
+  {q:"Last night I ___ a good film.",o:["see","seen","saw","seeing"],a:2},
+  {q:"There is ___ egg in the fridge.",o:["a","an","two","many"],a:1},
+  {q:"She is the ___ girl in our class.",o:["tall","taller","tallest","more tall"],a:2},
+  {q:"I ___ my keys. Can you help me look for them?",o:["lose","have lost","was losing","am lose"],a:1},
+  {q:"What ___ you doing when I called?",o:["are","were","did","have"],a:1},
+  {q:"If I see him, I ___ him the news.",o:["tell","told","will tell","would tell"],a:2},
+  {q:"The cake ___ by my mother yesterday.",o:["made","was made","is made","has made"],a:1},
+  {q:"He said he ___ tired.",o:["is","was","has been","will be"],a:1},
+  {q:"I ___ her for ten years. We met at school.",o:["know","knew","have known","am knowing"],a:2},
+  {q:"She is looking forward to ___ you.",o:["see","seeing","saw","seen"],a:1},
+  {q:"If I ___ you, I would accept the offer.",o:["am","was","were","be"],a:2},
+  {q:"He denied ___ the window.",o:["break","to break","breaking","broke"],a:2},
+  {q:"By the end of this year, they ___ the bridge.",o:["will build","will have built","are building","built"],a:1},
+  {q:"Hardly ___ the house when it started to rain.",o:["had we left","we had left","we left","did we left"],a:0},
+  {q:"I wish I ___ harder when I was at school.",o:["studied","had studied","would study","have studied"],a:1}
+];
+const TEST_C = [
+  {q:"___ is your name?",o:["Who","What","Where","When"],a:1},
+  {q:"I ___ not tired.",o:["is","am","are","do"],a:1},
+  {q:"She ___ two cats.",o:["have","has","is","are"],a:1},
+  {q:"Do you ___ a pen?",o:["has","have","having","had"],a:1},
+  {q:"My sister ___ tennis on Fridays.",o:["play","plays","playing","is play"],a:1},
+  {q:"We ___ to Alexandria last week.",o:["go","goes","went","gone"],a:2},
+  {q:"This book is ___ than that one.",o:["good","better","best","more good"],a:1},
+  {q:"I ___ lunch when you phoned.",o:["have","was having","am having","will have"],a:1},
+  {q:"She has lived in Cairo ___ 2018.",o:["for","since","from","during"],a:1},
+  {q:"You ___ smoke here. It's not allowed.",o:["mustn't","don't have to","needn't","haven't"],a:0},
+  {q:"If it ___ tomorrow, we'll cancel the picnic.",o:["rains","will rain","rained","would rain"],a:0},
+  {q:"English ___ all over the world.",o:["speaks","is spoken","is speaking","spoke"],a:1},
+  {q:"She asked me ___ I wanted tea or coffee.",o:["that","if","what","do"],a:1},
+  {q:"I ___ for two hours when he finally arrived.",o:["waited","had been waiting","have waited","was wait"],a:1},
+  {q:"He's very good ___ solving problems.",o:["in","at","on","for"],a:1},
+  {q:"I'd rather you ___ smoke in here.",o:["don't","didn't","won't","not"],a:1},
+  {q:"She suggested ___ to the museum.",o:["to go","going","go","went"],a:1},
+  {q:"This time next week, I ___ on a beach in Hurghada.",o:["will lie","will be lying","lie","have lain"],a:1},
+  {q:"Not only ___ late, but he also forgot the documents.",o:["he was","was he","he is","is he"],a:1},
+  {q:"Had I known about the traffic, I ___ earlier.",o:["would leave","would have left","will leave","left"],a:1}
+];
+const TEST_D = [
+  {q:"I ___ a student.",o:["is","are","am","be"],a:2},
+  {q:"___ she your sister?",o:["Do","Is","Are","Does"],a:1},
+  {q:"We ___ tea in the morning.",o:["drinks","drink","drinking","is drink"],a:1},
+  {q:"He ___ like fish.",o:["don't","doesn't","isn't","not"],a:1},
+  {q:"I'm ___ a letter now.",o:["write","writes","writing","wrote"],a:2},
+  {q:"She ___ her homework yesterday.",o:["do","did","does","done"],a:1},
+  {q:"Which is the ___ city in Egypt?",o:["big","bigger","biggest","most big"],a:2},
+  {q:"I have never ___ sushi.",o:["eat","ate","eaten","eating"],a:2},
+  {q:"While I ___ the dishes, the phone rang.",o:["wash","was washing","washed","have washed"],a:1},
+  {q:"You ___ wear a uniform at this school. It's the rule.",o:["have to","can","might","would"],a:0},
+  {q:"If I ___ rich, I would buy a big house.",o:["am","will be","were","have been"],a:2},
+  {q:"The letter ___ yet.",o:["didn't send","hasn't been sent","wasn't send","isn't sending"],a:1},
+  {q:"He told me he ___ the film the week before.",o:["saw","had seen","has seen","sees"],a:1},
+  {q:"She ___ English for five years now.",o:["studies","has been studying","studied","is studying"],a:1},
+  {q:"I'm not interested ___ football.",o:["on","at","in","about"],a:2},
+  {q:"If he ___ the train, he would have arrived on time.",o:["caught","had caught","catches","would catch"],a:1},
+  {q:"I can't help ___ when I hear that joke.",o:["laugh","to laugh","laughing","laughed"],a:2},
+  {q:"By the time you arrive, we ___ dinner.",o:["will finish","will have finished","finish","are finishing"],a:1},
+  {q:"Rarely ___ such a beautiful view.",o:["I have seen","have I seen","I saw","did I seen"],a:1},
+  {q:"It was the first time she ___ abroad.",o:["has travelled","had travelled","travels","was travelling"],a:1}
+];
+const TEST_E = [
+  {q:"He ___ my friend.",o:["are","am","is","be"],a:2},
+  {q:"___ you speak English?",o:["Are","Do","Is","Does"],a:1},
+  {q:"She ___ breakfast at 7 o'clock.",o:["have","has","having","haves"],a:1},
+  {q:"I ___ like coffee.",o:["doesn't","don't","isn't","not"],a:1},
+  {q:"The children ___ in the garden now.",o:["play","plays","are playing","played"],a:2},
+  {q:"We ___ a great time last weekend.",o:["have","had","has","having"],a:1},
+  {q:"Ali is ___ than his brother.",o:["young","younger","youngest","more young"],a:1},
+  {q:"Have you ___ your homework yet?",o:["do","did","done","doing"],a:2},
+  {q:"It ___ when we left the house.",o:["rained","was raining","rains","has rained"],a:1},
+  {q:"You ___ see a doctor. You look ill.",o:["should","must be","would","can't"],a:0},
+  {q:"If you heat ice, it ___.",o:["melts","will melt","melted","would melt"],a:0},
+  {q:"A new bridge ___ next year.",o:["builds","will be built","is building","built"],a:1},
+  {q:"She said she ___ come to the party.",o:["can't","couldn't","doesn't","isn't"],a:1},
+  {q:"They ___ for hours when the bus finally came.",o:["had been waiting","have been waiting","were wait","waited"],a:0},
+  {q:"He apologised ___ being late.",o:["of","for","about","to"],a:1},
+  {q:"I wish I ___ speak French.",o:["can","could","would","will"],a:1},
+  {q:"She's used to ___ up early.",o:["wake","waking","woke","wakes"],a:1},
+  {q:"By 2030, scientists ___ a cure for the disease.",o:["will find","will have found","find","found"],a:1},
+  {q:"Had it not been for your help, I ___ the exam.",o:["would fail","would have failed","failed","will fail"],a:1},
+  {q:"Seldom ___ such generosity.",o:["we have seen","have we seen","we saw","did we seen"],a:1}
+];
+const TEST_VERSIONS = {A:TEST_A, B:TEST_B, C:TEST_C, D:TEST_D, E:TEST_E};
+let QUESTIONS = TEST_A, curVer = "A";
+function pickVersion(){
+  const keys = Object.keys(TEST_VERSIONS); let used = [];
+  try { used = JSON.parse(localStorage.getItem("ef-versions") || "[]"); } catch(e) {}
+  let left = keys.filter(k => !used.includes(k));
+  if (!left.length) { const last = used[used.length - 1]; left = keys.filter(k => k !== last); used = []; }
+  const v = left[Math.floor(Math.random() * left.length)];
+  used.push(v);
+  try { localStorage.setItem("ef-versions", JSON.stringify(used)); } catch(e) {}
+  return v;
+}
+function shuffled(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function buildTest(v){
+  curVer = v;
+  QUESTIONS = TEST_VERSIONS[v].map(q => { const right = q.o[q.a], o = shuffled(q.o); return {q:q.q, o, a:o.indexOf(right)}; });
+}
 const LEVELS = [
   {max:4,  l:"A1",name:"Beginner",c:"var(--present)",d:"You know some basic words and sentences. We'll build strong foundations: to be, present simple and everyday vocabulary."},
   {max:8,  l:"A2",name:"Elementary",c:"var(--sky)",d:"You can handle simple everyday situations. Next steps: past simple, present continuous and more confident speaking."},
@@ -812,14 +1242,14 @@ const LEVELS = [
 const overlay = document.getElementById("testOverlay"), body = document.getElementById("quizBody");
 let cur = 0, answers = [], lastFocus = null;
 
-function openTest(){ lastFocus = document.activeElement; cur = 0; answers = new Array(QUESTIONS.length).fill(null); overlay.hidden = false; document.body.style.overflow = "hidden"; renderQ(); }
+function openTest(){ lastFocus = document.activeElement; buildTest(pickVersion()); cur = 0; answers = new Array(QUESTIONS.length).fill(null); overlay.hidden = false; document.body.style.overflow = "hidden"; renderQ(); }
 function closeTest(){ overlay.hidden = true; document.body.style.overflow = ""; lastFocus && lastFocus.focus(); }
 function renderQ(){
   const item = QUESTIONS[cur];
   body.innerHTML = `
     <div style="display:grid;gap:18px">
       <div class="bar" aria-hidden="true"><i style="width:${(cur/QUESTIONS.length)*100}%"></i></div>
-      <p class="qmeta">Question ${cur+1} of ${QUESTIONS.length} · Choose the correct answer</p>
+      <p class="qmeta">Question ${cur+1} of ${QUESTIONS.length} · Version ${curVer} · Choose the correct answer</p>
       <p class="qtext">${esc(item.q)}</p>
       <div class="opts">${item.o.map((o,i)=>`<button class="opt" type="button" data-i="${i}" aria-pressed="${answers[cur]===i}">${esc(o)}</button>`).join("")}</div>
       <div class="qnav">
@@ -837,7 +1267,7 @@ function renderResult(){
   const lv = LEVELS.find(x => score <= x.max);
   body.innerHTML = `
     <div class="result">
-      <p class="qmeta">Your result</p>
+      <p class="qmeta">Your result · Version ${curVer}</p>
       <div class="badge" style="--lc:${lv.c}">${lv.l}</div>
       <h3 style="font-size:1.7rem">${lv.name}</h3>
       <p><b style="color:var(--ink)">${score} / ${QUESTIONS.length}</b> correct answers</p>
@@ -1114,4 +1544,142 @@ document.addEventListener("click", e => {
 igrid.addEventListener("click", e => { const c = e.target.closest(".ic"); if (c && igrid.classList.contains("quiz-on")) c.classList.add("open"); });
 igrid.addEventListener("keydown", e => { const c = e.target.closest(".ic"); if (c && (e.key==="Enter"||e.key===" ") && igrid.classList.contains("quiz-on")){ e.preventDefault(); c.classList.add("open"); } });
 </script>
+<script>
+// ===== Prefixes & Suffixes (advanced) + more irregular verbs
+(function(){
+const $=s=>document.querySelector(s);
+const E=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// [group, affix, meaning, arabic, note, "base>word;..."]
+const AFR=[
+["Prefix: negative","un-","not; the opposite of","ليس / عكس","Most common negative prefix. No spelling change.","happy>unhappy;fair>unfair;usual>unusual;lock>unlock;do>undo;likely>unlikely"],
+["Prefix: negative","in- / im- / il- / ir-","not","ليس / غير","im- before b, m, p · il- before l · ir- before r.","active>inactive;possible>impossible;polite>impolite;legal>illegal;logical>illogical;regular>irregular;responsible>irresponsible"],
+["Prefix: negative","dis-","not; the opposite; removal","عكس / إزالة","","agree>disagree;honest>dishonest;appear>disappear;connect>disconnect;like>dislike;trust>distrust"],
+["Prefix: negative","non-","not; without","غير / بدون","Often with a hyphen before capital letters or for clarity.","stop>non-stop;fiction>non-fiction;sense>nonsense;smoker>non-smoker;profit>non-profit"],
+["Prefix: negative","mis-","wrongly; badly","بشكل خاطئ","","understand>misunderstand;spell>misspell;lead>mislead;use>misuse;behave>misbehave;judge>misjudge"],
+["Prefix: negative","mal-","bad; badly","سيء","Formal / medical.","function>malfunction;nutrition>malnutrition;practice>malpractice;treat>maltreat"],
+["Prefix: negative","anti-","against","ضد","Usually with a hyphen before vowels.","social>antisocial;biotic>antibiotic;virus>antivirus;clockwise>anti-clockwise;war>anti-war"],
+["Prefix: negative","de-","reverse; remove","عكس / إزالة","","activate>deactivate;code>decode;frost>defrost;compress>decompress;value>devalue"],
+["Prefix: negative","counter-","against; in response","مضاد","","attack>counterattack;act>counteract;clockwise>counter-clockwise;argument>counterargument"],
+["Prefix: time & order","re-","again; back","مرة أخرى","","write>rewrite;build>rebuild;consider>reconsider;turn>return;appear>reappear;place>replace"],
+["Prefix: time & order","pre-","before","قبل","","view>preview;historic>prehistoric;pay>prepay;heat>preheat;school>pre-school;judge>prejudge"],
+["Prefix: time & order","post-","after","بعد","","war>post-war;graduate>postgraduate;pone>postpone;mortem>post-mortem"],
+["Prefix: time & order","fore-","before; in front","قبل / أمام","","cast>forecast;see>foresee;head>forehead;word>foreword;tell>foretell"],
+["Prefix: time & order","ex-","former; out of","سابق / خارج","Hyphen when it means 'former'.","wife>ex-wife;president>ex-president;port>export;tract>extract;change>exchange"],
+["Prefix: time & order","mid-","middle","منتصف","","night>midnight;summer>midsummer;term>mid-term;way>midway;air>mid-air"],
+["Prefix: size & degree","over-","too much; above","أكثر من اللازم / فوق","","eat>overeat;work>overwork;react>overreact;cook>overcook;estimate>overestimate;take>overtake"],
+["Prefix: size & degree","under-","too little; below","أقل من اللازم / تحت","","estimate>underestimate;cook>undercook;pay>underpay;ground>underground;line>underline;stand>understand"],
+["Prefix: size & degree","out-","more than; beyond","أكثر من / خارج","","run>outrun;number>outnumber;grow>outgrow;live>outlive;perform>outperform;do>outdo"],
+["Prefix: size & degree","super-","above; beyond; very","فوق / فائق","","market>supermarket;natural>supernatural;human>superhuman;star>superstar;impose>superimpose"],
+["Prefix: size & degree","hyper-","extremely; too much","مفرط","","active>hyperactive;sensitive>hypersensitive;tension>hypertension;market>hypermarket"],
+["Prefix: size & degree","ultra-","extremely; beyond","فائق / أقصى","","modern>ultramodern;sound>ultrasound;violet>ultraviolet;light>ultralight"],
+["Prefix: size & degree","mega-","huge; very large","ضخم","","star>megastar;store>megastore;phone>megaphone;city>megacity"],
+["Prefix: size & degree","micro-","very small","صغير جدًا","","scope>microscope;wave>microwave;phone>microphone;organism>microorganism;chip>microchip"],
+["Prefix: size & degree","extra-","beyond; outside","إضافي / خارج","","ordinary>extraordinary;curricular>extracurricular;terrestrial>extraterrestrial;large>extra-large"],
+["Prefix: number","uni- / mono-","one","واحد","","form>uniform;cycle>unicycle;corn>unicorn;tone>monotone;logue>monologue;rail>monorail"],
+["Prefix: number","bi-","two","اثنان","","cycle>bicycle;lingual>bilingual;annual>biannual;focal>bifocal;monthly>bimonthly"],
+["Prefix: number","tri-","three","ثلاثة","","angle>triangle;cycle>tricycle;lingual>trilingual;athlon>triathlon;pod>tripod"],
+["Prefix: number","multi-","many","متعدد","","cultural>multicultural;national>multinational;media>multimedia;purpose>multipurpose;task>multitask"],
+["Prefix: number","semi-","half; partly","نصف","","circle>semicircle;final>semi-final;colon>semicolon;detached>semi-detached"],
+["Prefix: relationship","co-","together; with","مع / مشترك","","operate>cooperate;exist>coexist;author>co-author;worker>co-worker;pilot>co-pilot;ordinate>coordinate"],
+["Prefix: relationship","inter-","between; among","بين","","national>international;net>internet;act>interact;view>interview;change>interchange"],
+["Prefix: relationship","sub-","under; below; less than","تحت / فرعي","","marine>submarine;way>subway;title>subtitle;standard>substandard;urban>suburban;category>subcategory"],
+["Prefix: relationship","trans-","across; through","عبر","","port>transport;late>translate;form>transform;atlantic>transatlantic;plant>transplant;fer>transfer"],
+["Prefix: relationship","pro-","for; in favour of; forward","مؤيد / للأمام","","gress>progress;noun>pronoun;vide>provide;active>proactive;democracy>pro-democracy"],
+["Prefix: relationship","tele-","far; at a distance","بعيد","","phone>telephone;vision>television;scope>telescope;communication>telecommunication;work>telework"],
+["Prefix: relationship","auto-","self","ذاتي","","biography>autobiography;graph>autograph;matic>automatic;pilot>autopilot;mobile>automobile"],
+["Prefix: relationship","en- / em-","make; put into","يجعل / يضع في","em- before b, m, p.","large>enlarge;courage>encourage;able>enable;power>empower;body>embody;bed>embed"],
+["Noun suffix","-tion / -sion","the act or result of","فعل / نتيجة","Verb → noun. -sion after d, s, de (decide → decision).","educate>education;decide>decision;create>creation;explain>explanation;invade>invasion;discuss>discussion"],
+["Noun suffix","-ment","the result or state of","حالة / نتيجة","","develop>development;agree>agreement;achieve>achievement;improve>improvement;govern>government;move>movement"],
+["Noun suffix","-ness","state or quality of","حالة / صفة","Adjective → noun. y → i: happy → happiness.","happy>happiness;kind>kindness;dark>darkness;ill>illness;aware>awareness;weak>weakness"],
+["Noun suffix","-ity / -ty","quality or state of","صفة / حالة","Often from adjectives, more formal than -ness.","active>activity;possible>possibility;secure>security;able>ability;real>reality;equal>equality"],
+["Noun suffix","-ance / -ence","action, state or quality","فعل / حالة","Choose by learning the word: importance, difference.","important>importance;different>difference;perform>performance;depend>dependence;appear>appearance;absent>absence"],
+["Noun suffix","-er / -or / -ar","a person or thing that does","الفاعل / من يقوم بـ","","teach>teacher;act>actor;direct>director;beg>beggar;invent>inventor;employ>employer"],
+["Noun suffix","-ist","a person who works with or believes in","متخصص / مؤمن بـ","","art>artist;science>scientist;tour>tourist;pian>pianist;special>specialist;social>socialist"],
+["Noun suffix","-ee","a person who receives the action","المستفيد / المتلقي","Opposite of -er / -or.","employ>employee;train>trainee;interview>interviewee;pay>payee;address>addressee"],
+["Noun suffix","-ship","state, skill or relationship","علاقة / مهارة","","friend>friendship;leader>leadership;relation>relationship;partner>partnership;citizen>citizenship;champion>championship"],
+["Noun suffix","-hood","state or period of life","مرحلة / حالة","","child>childhood;neighbour>neighbourhood;parent>parenthood;adult>adulthood;brother>brotherhood"],
+["Noun suffix","-dom","state, rank or area","حالة / مملكة","","free>freedom;king>kingdom;bore>boredom;wise>wisdom;star>stardom"],
+["Noun suffix","-ism","belief, system or practice","مذهب / نظام","","tour>tourism;real>realism;capital>capitalism;critic>criticism;optimist>optimism"],
+["Noun suffix","-ology","the study of","علم","","bio>biology;psych>psychology;soci>sociology;techn>technology;geo>geology"],
+["Verb suffix","-ize / -ise","to make or become","يجعل / يصبح","-ize (US) and -ise (UK) are both correct.","modern>modernize;real>realize;organ>organize;memor>memorize;special>specialise;global>globalise"],
+["Verb suffix","-ify","to make or become","يجعل / يصبح","y → i before -fy: pure → purify.","simple>simplify;clear>clarify;pure>purify;beauty>beautify;class>classify;note>notify"],
+["Verb suffix","-en","to make or become","يجعل / يصبح","","wide>widen;short>shorten;strength>strengthen;dark>darken;fright>frighten;length>lengthen"],
+["Verb suffix","-ate","to cause; to become","يسبب / يصبح","","active>activate;origin>originate;motiv>motivate;liber>liberate;cultiv>cultivate"],
+["Adjective suffix","-able / -ible","can be done; worthy of","يمكن أن / قابل لـ","-able is more common; -ible is often on Latin roots.","read>readable;comfort>comfortable;reason>reasonable;flex>flexible;vis>visible;access>accessible"],
+["Adjective suffix","-ful","full of","مليء بـ","One 'l' only: careful, not carefull.","care>careful;help>helpful;beauty>beautiful;use>useful;wonder>wonderful;success>successful"],
+["Adjective suffix","-less","without","بدون","","care>careless;home>homeless;hope>hopeless;use>useless;end>endless;fear>fearless"],
+["Adjective suffix","-ous","full of; having","مليء بـ","","danger>dangerous;fame>famous;nerve>nervous;courage>courageous;adventure>adventurous;mystery>mysterious"],
+["Adjective suffix","-al","relating to","متعلق بـ","","music>musical;nation>national;culture>cultural;tradition>traditional;emotion>emotional;politic>political"],
+["Adjective suffix","-ic / -ical","relating to; like","متعلق بـ","","history>historic;economy>economic;athlete>athletic;hero>heroic;magic>magical;logic>logical"],
+["Adjective suffix","-ive","tending to; having the nature of","يميل إلى","","act>active;create>creative;attract>attractive;effect>effective;compete>competitive;impress>impressive"],
+["Adjective suffix","-ant / -ent","being; doing","صفة الفاعل","","please>pleasant;differ>different;depend>dependent;ignore>ignorant;confide>confident;intelligence>intelligent"],
+["Adjective suffix","-ish","somewhat; like","نوعًا ما / يشبه","","child>childish;red>reddish;style>stylish;self>selfish;fool>foolish;British>Britishish"],
+["Adjective suffix","-ary / -ory","connected with","متعلق بـ","","imagine>imaginary;second>secondary;custom>customary;satisfy>satisfactory;advise>advisory"],
+["Adjective suffix","-y","full of; characterised by","مليء بـ","Double the last consonant: sun → sunny.","sun>sunny;rain>rainy;health>healthy;salt>salty;luck>lucky;fog>foggy"],
+["Adverb suffix","-ly","in a ... way","بطريقة ...","Adjective → adverb. y → i: happy → happily.","slow>slowly;careful>carefully;happy>happily;quick>quickly;easy>easily;real>really"],
+["Adverb suffix","-ward(s)","in the direction of","في اتجاه","","back>backward;for>forward;up>upward;down>downward;home>homeward"],
+["Adverb suffix","-wise","in the manner of; regarding","من حيث / بطريقة","","clock>clockwise;like>likewise;other>otherwise;money>moneywise;length>lengthwise"]
+].map(([g,a,m,ar,n,ex],i)=>({g,a,m,ar,n,i,k:a.replace(/-/g,"").split(/ \/ /)[0],ex:ex.split(";").map(s=>{const [b,w]=s.split(">");return {b,w};}).filter(e=>!/ishish/.test(e.w))}));
+// fix awkward items
+AFR.forEach(x=>{ if(x.a==="-ish") x.ex=x.ex.filter(e=>e.w!=="Britishish"); if(x.a==="post-") x.ex=x.ex.filter(e=>e.w!=="postpone"&&e.w!=="post-mortem"); });
+const PRE=x=>x.g.startsWith("Prefix");
+const FILT=[["all","All"],["pre","Prefixes"],["Noun suffix","Noun suffixes"],["Verb suffix","Verb suffixes"],["Adjective suffix","Adjective suffixes"],["Adverb suffix","Adverb suffixes"]];
+const COL={"Prefix: negative":"var(--pink)","Prefix: time & order":"var(--sky)","Prefix: size & degree":"var(--future)","Prefix: number":"var(--sun)","Prefix: relationship":"var(--present)","Noun suffix":"var(--past)","Verb suffix":"var(--future)","Adjective suffix":"var(--present)","Adverb suffix":"var(--sky)"};
+let f="all";
+function speak(t){ try{ speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; u.rate=.85; speechSynthesis.speak(u);}catch(e){} }
+function draw(){
+  const q=$("#afsearch").value.trim().toLowerCase();
+  const rows=AFR.filter(x=>(f==="all"||(f==="pre"?PRE(x):x.g===f))&&(!q||(x.a+x.m+x.ar+x.ex.map(e=>e.w).join(" ")).toLowerCase().includes(q)));
+  $("#afgrid").innerHTML=rows.map(x=>`<article class="afc" style="--c:${COL[x.g]}"><div class="afc-g">${E(x.g)}</div><div class="afc-h"><span class="afc-k">${E(x.a)}</span><span class="afc-m">${E(x.m)}</span></div><div class="afc-ar" lang="ar">${E(x.ar)}</div>${x.n?`<p class="afc-n">${E(x.n)}</p>`:""}<div class="afw2">${x.ex.map(e=>`<button type="button" data-w="${E(e.w)}" aria-label="Hear ${E(e.w)}">${PRE(x)?`<small><i>${E(x.k)}</i> + ${E(e.b)}</small>`:`<small>${E(e.b)} + <i>${E(x.k)}</i></small>`}${E(e.w)}</button>`).join("")}</div></article>`).join("")||'<p class="hint">No match. Try another word.</p>';
+  $("#afcount").textContent=`Showing ${rows.length} of ${AFR.length} prefixes and suffixes`;
+}
+$("#afsearch").addEventListener("input",draw);
+$("#affilters").addEventListener("click",e=>{const b=e.target.closest("[data-af]");if(!b)return;f=b.dataset.af;document.querySelectorAll("#affilters [data-af]").forEach(x=>x.setAttribute("aria-pressed",x===b));draw();});
+$("#afgrid").addEventListener("click",e=>{const b=e.target.closest("[data-w]");if(b)speak(b.dataset.w);});
+$("#affilters").innerHTML=FILT.map(([k,l],i)=>`<button type="button" class="aftab" data-af="${E(k)}" aria-pressed="${i===0}">${E(l)}</button>`).join("");
+draw();
+// ---- quiz
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const PS={"Noun suffix":"noun","Verb suffix":"verb","Adjective suffix":"adjective","Adverb suffix":"adverb"};
+let Q=[],qi=0,qs=0,lock=false;
+function gen(){
+  const all=AFR.flatMap(x=>x.ex.map(e=>({...e,x}))),out=[];
+  const mk={
+   meaning:()=>{const x=sh(AFR)[0],others=sh([...new Set(AFR.filter(y=>y.m!==x.m).map(y=>y.m))]).slice(0,3);return{q:`What does “${x.a}” mean?`,o:sh([x.m,...others]),a:x.m,x:`${x.a} → ${x.m}. Example: ${x.ex[0].w}.`};},
+   build:()=>{const e=sh(all)[0],x=e.x,w=sh(all.filter(y=>y.w!==e.w)).slice(0,3).map(y=>y.w);return{q:PRE(x)?`${x.k}- + ${e.b} = ?`:`${e.b} + -${x.k} = ?`,o:sh([e.w,...w]),a:e.w,x:`${x.a} means “${x.m}”.`};},
+   pos:()=>{const x=sh(AFR.filter(y=>PS[y.g]))[0];return{q:`Words ending in “${x.a}” are usually…`,o:["noun","verb","adjective","adverb"],a:PS[x.g],x:`${x.a} forms ${PS[x.g]}s, e.g. ${x.ex[0].w}.`};},
+   which:()=>{const x=sh(AFR)[0],e=sh(x.ex)[0],bad=sh(all.filter(y=>y.x.a!==x.a&&!(PRE(x)?y.w.startsWith(x.k):y.w.endsWith(x.k)))).slice(0,3).map(y=>y.w);return{q:`Which word has the ${PRE(x)?"prefix":"suffix"} “${x.a}”?`,o:sh([e.w,...bad]),a:e.w,x:`${e.w} = ${PRE(x)?x.k+" + "+e.b:e.b+" + "+x.k}.`};}
+  };
+  ["meaning","build","pos","build","which","meaning","build","which","pos","build"].forEach(t=>out.push(mk[t]()));
+  return out;
+}
+function show(){
+  const box=$("#afquiz");
+  if(qi>=Q.length){box.innerHTML=`<h3>Quiz finished</h3><p class="afq-q">Your score: ${qs} / ${Q.length}</p><p class="hint">${qs>=8?"Excellent! You really know your word parts.":qs>=5?"Good work. Review the cards above and try again.":"Keep going. Read the cards above, then try again."}</p><button class="afq-s" type="button" id="afagain">Try new questions</button>`;return;}
+  const it=Q[qi];lock=false;
+  box.innerHTML=`<h3>Word-building quiz</h3><p class="hint">Question ${qi+1} of ${Q.length} · Score ${qs}</p><p class="afq-q">${E(it.q)}</p><div class="afq-o">${it.o.map(o=>`<button type="button" data-o="${E(o)}">${E(o)}</button>`).join("")}</div><p class="afq-x" id="afx" aria-live="polite"></p>`;
+}
+$("#afquiz").addEventListener("click",e=>{
+  if(e.target.id==="afagain"){Q=gen();qi=0;qs=0;show();return;}
+  if(e.target.id==="afnext"){qi++;show();return;}
+  const b=e.target.closest("[data-o]");if(!b||lock)return;
+  const it=Q[qi];lock=true;const ok=b.dataset.o===it.a;if(ok)qs++;
+  b.classList.add(ok?"ok":"no");
+  document.querySelectorAll("#afquiz [data-o]").forEach(x=>{if(x.dataset.o===it.a)x.classList.add("ok");x.disabled=true;});
+  $("#afx").innerHTML=`${ok?"Correct! ":"Not quite. "}${E(it.x)} <br><button class="afq-s" type="button" id="afnext">${qi+1>=Q.length?"See score":"Next"}</button>`;
+});
+Q=gen();show();
+// ---- more irregular verbs (added to the existing table; duplicates skipped)
+const MORE=[["arise","arose","arisen","ينشأ"],["awake","awoke","awoken","يستيقظ"],["bear","bore","borne","يتحمل"],["beat","beat","beaten","يضرب / يهزم"],["become","became","become","يصبح"],["bend","bent","bent","ينحني"],["bet","bet","bet","يراهن"],["bind","bound","bound","يربط"],["bite","bit","bitten","يعض"],["bleed","bled","bled","ينزف"],["blow","blew","blown","ينفخ"],["breed","bred","bred","يربّي"],["broadcast","broadcast","broadcast","يبث"],["burn","burnt / burned","burnt / burned","يحرق"],["burst","burst","burst","ينفجر"],["cast","cast","cast","يرمي / يختار ممثلين"],["catch","caught","caught","يمسك"],["choose","chose","chosen","يختار"],["cling","clung","clung","يتشبث"],["creep","crept","crept","يزحف"],["deal","dealt","dealt","يتعامل"],["dig","dug","dug","يحفر"],["dive","dived / dove","dived","يغوص"],["draw","drew","drawn","يرسم"],["dream","dreamt / dreamed","dreamt / dreamed","يحلم"],["drive","drove","driven","يقود"],["feed","fed","fed","يطعم"],["feel","felt","felt","يشعر"],["fight","fought","fought","يقاتل"],["find","found","found","يجد"],["flee","fled","fled","يهرب"],["fling","flung","flung","يقذف"],["fly","flew","flown","يطير"],["forbid","forbade","forbidden","يمنع"],["forecast","forecast","forecast","يتوقع"],["foresee","foresaw","foreseen","يتنبأ"],["forgive","forgave","forgiven","يسامح"],["freeze","froze","frozen","يتجمد"],["grind","ground","ground","يطحن"],["grow","grew","grown","ينمو"],["hang","hung","hung","يعلّق"],["hide","hid","hidden","يختبئ"],["hit","hit","hit","يضرب"],["hold","held","held","يمسك"],["hurt","hurt","hurt","يؤلم"],["keep","kept","kept","يحتفظ"],["kneel","knelt","knelt","يركع"],["lay","laid","laid","يضع"],["lead","led","led","يقود"],["lean","leant / leaned","leant / leaned","يميل"],["leap","leapt / leaped","leapt / leaped","يقفز"],["learn","learnt / learned","learnt / learned","يتعلم"],["leave","left","left","يغادر"],["lend","lent","lent","يُعير"],["let","let","let","يسمح"],["lie","lay","lain","يستلقي"],["light","lit","lit","يُضيء"],["lose","lost","lost","يفقد"],["mean","meant","meant","يعني"],["meet","met","met","يقابل"],["mislead","misled","misled","يضلل"],["misunderstand","misunderstood","misunderstood","يسيء الفهم"],["overcome","overcame","overcome","يتغلب على"],["overtake","overtook","overtaken","يتجاوز"],["pay","paid","paid","يدفع"],["prove","proved","proven / proved","يُثبت"],["put","put","put","يضع"],["quit","quit","quit","يترك / يقلع"],["read","read","read","يقرأ"],["rebuild","rebuilt","rebuilt","يعيد البناء"],["repay","repaid","repaid","يسدد"],["rewrite","rewrote","rewritten","يعيد الكتابة"],["rid","rid","rid","يتخلص من"],["ride","rode","ridden","يركب"],["ring","rang","rung","يرن"],["rise","rose","risen","يرتفع"],["run","ran","run","يجري"],["saw","sawed","sawn / sawed","ينشر"],["say","said","said","يقول"],["see","saw","seen","يرى"],["seek","sought","sought","يبحث عن"],["sell","sold","sold","يبيع"],["send","sent","sent","يرسل"],["set","set","set","يضبط"],["sew","sewed","sewn / sewed","يخيط"],["shake","shook","shaken","يهز"],["shed","shed","shed","يسكب / يُسقط"],["shine","shone","shone","يلمع"],["shoot","shot","shot","يطلق النار"],["show","showed","shown","يُظهر"],["shrink","shrank","shrunk","ينكمش"],["shut","shut","shut","يغلق"],["sing","sang","sung","يغني"],["sink","sank","sunk","يغرق"],["sit","sat","sat","يجلس"],["sleep","slept","slept","ينام"],["slide","slid","slid","ينزلق"],["smell","smelt / smelled","smelt / smelled","يشم"],["sow","sowed","sown / sowed","يزرع"],["speak","spoke","spoken","يتكلم"],["speed","sped","sped","يسرع"],["spell","spelt / spelled","spelt / spelled","يتهجى"],["spend","spent","spent","ينفق"],["spill","spilt / spilled","spilt / spilled","يسكب"],["spin","spun","spun","يغزل / يدور"],["spit","spat","spat","يبصق"],["split","split","split","ينقسم"],["spoil","spoilt / spoiled","spoilt / spoiled","يفسد"],["spread","spread","spread","ينشر"],["spring","sprang","sprung","يقفز"],["stand","stood","stood","يقف"],["steal","stole","stolen","يسرق"],["stick","stuck","stuck","يلصق"],["sting","stung","stung","يلدغ"],["stink","stank","stunk","تفوح منه رائحة كريهة"],["stride","strode","stridden","يخطو بخطوات واسعة"],["strike","struck","struck","يضرب / يُضرب"],["string","strung","strung","يربط بخيط"],["strive","strove","striven","يجتهد"],["swear","swore","sworn","يقسم / يشتم"],["sweep","swept","swept","يكنس"],["swell","swelled","swollen","ينتفخ"],["swim","swam","swum","يسبح"],["swing","swung","swung","يتأرجح"],["take","took","taken","يأخذ"],["teach","taught","taught","يعلّم"],["tear","tore","torn","يمزق"],["tell","told","told","يخبر"],["think","thought","thought","يفكر"],["throw","threw","thrown","يرمي"],["thrust","thrust","thrust","يدفع بقوة"],["tread","trod","trodden","يدوس"],["undergo","underwent","undergone","يخضع لـ"],["understand","understood","understood","يفهم"],["undertake","undertook","undertaken","يتعهد / يتولى"],["undo","undid","undone","يُلغي / يفك"],["upset","upset","upset","يزعج"],["wake","woke","woken","يوقظ / يستيقظ"],["wear","wore","worn","يرتدي"],["weave","wove","woven","ينسج"],["weep","wept","wept","يبكي"],["wet","wet","wet","يبلل"],["win","won","won","يفوز"],["wind","wound","wound","يلف"],["withdraw","withdrew","withdrawn","يسحب / ينسحب"],["withhold","withheld","withheld","يحجب"],["withstand","withstood","withstood","يتحمل / يصمد"],["wring","wrung","wrung","يعصر"],["write","wrote","written","يكتب"]];
+if(typeof VERBS!=="undefined"&&typeof renderVerbs==="function"){
+  const have=new Set(VERBS.map(v=>v[0]));
+  MORE.forEach(v=>{if(!have.has(v[0])){VERBS.push(v);have.add(v[0]);}});
+  VERBS.sort((a,b)=>a[0].localeCompare(b[0]));
+  const h=document.querySelector("#verbs h2");if(h)h.textContent=VERBS.length+" irregular verbs you need";
+  renderVerbs();
+}
+})();
+
+</script>
+
 </body></html>
