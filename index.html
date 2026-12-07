@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Dr. Randa's English Family</title>
-<meta name="description" content="Learn English with Dr. Randa Hassanen: the 12 tenses with 20 examples each, 170 irregular verbs, prefixes and suffixes, conversations, slang, idioms and a free level test with 5 versions.">
+<meta name="description" content="Learn English with Dr. Randa Hassanen: the 12 tenses with 20 examples each, tap-to-hear sentences, 170 irregular verbs, prefixes and suffixes, conversations, slang, idioms and a free level test with 5 versions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Cairo:wght@500;700&display=swap">
@@ -363,6 +363,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 #affixes .afq-o button.no{background:#d64545;color:#fff;border-color:#d64545}
 #affixes .afq-s{display:inline-block;margin-top:12px;padding:10px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--surface);font:inherit;font-weight:700;cursor:pointer}
 #affixes .afq-x{color:var(--muted);font-size:.92rem;margin-top:10px;min-height:1.4em}
+/* ===== Tap-to-hear (all English sentences) ===== */
+.sayable{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s}
+.sayable:hover{background:color-mix(in srgb,var(--sun) 22%,transparent);border-radius:8px}
+.sayable.speaking{background:color-mix(in srgb,var(--sun) 45%,transparent);border-radius:8px;outline:2px solid var(--sun)}
+.ex li.sayable::after,.ex2 li>div.sayable::after,.cex.sayable::after,.sex.sayable::after,.iex.sayable::after,.imean.sayable::after,.smean.sayable::after,.qtext.sayable::after,.sticker b.sayable::after,.mc .sayable::after,.pairs span.sayable::after,.afc .sayable::after,.hero .lede.sayable::after,.vtable tr.sayable td:first-child::after,.sc h3.sayable::after,.ic h3.sayable::after{content:" 🔊";font-size:.72em;opacity:.5;white-space:nowrap}
+.bubble.sayable{position:relative}
+.bubble.sayable::after{content:"🔊";position:absolute;right:10px;top:6px;font-size:.8rem;opacity:.55}
+.sayhint{display:inline-flex;align-items:center;gap:8px;margin:0;padding:8px 14px;border-radius:999px;background:var(--surface);border:1.5px dashed var(--line);color:var(--ink);font-size:.9rem;font-weight:600;width:fit-content;max-width:100%}
+.sayhint .ar{color:var(--muted);font-weight:500}
+.voicebtn{position:fixed;left:14px;bottom:14px;z-index:40;display:flex;gap:6px;align-items:center;padding:10px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:700;font-size:.85rem;box-shadow:0 4px 14px rgba(0,0,0,.14);cursor:pointer}
 </style>
 
 <header>
@@ -1678,6 +1688,88 @@ if(typeof VERBS!=="undefined"&&typeof renderVerbs==="function"){
   const h=document.querySelector("#verbs h2");if(h)h.textContent=VERBS.length+" irregular verbs you need";
   renderVerbs();
 }
+})();
+
+</script>
+<script>
+// ===== Tap any English sentence to hear it
+(function(){
+const RULES=[
+ [".ex li",el=>{const c=el.cloneNode(true);c.querySelector("span")&&c.querySelector("span").remove();return c.textContent;}],
+ [".ex2 li > div",el=>{const c=el.cloneNode(true);c.querySelectorAll(".bar-ar").forEach(x=>x.remove());return c.textContent;}],
+ [".bubble:not(.hide)",el=>{const c=el.cloneNode(true);c.querySelectorAll("small,.bar-ar,.yt").forEach(x=>x.remove());return c.textContent;}],
+ [".sticker b",el=>el.textContent],
+ [".cex",el=>el.textContent],
+ [".sex",el=>el.textContent],
+ [".iex",el=>el.textContent.replace(/["“”]/g,"")],
+ [".imean",el=>el.textContent],
+ [".smean",el=>el.textContent],
+ [".sc h3",el=>el.textContent],
+ [".ic h3",el=>el.textContent],
+ [".pairs span",el=>el.textContent],
+ [".mc .wrong",el=>el.textContent],
+ [".mc .right",el=>el.textContent],
+ [".qtext",el=>el.textContent],
+ [".hero .lede",el=>el.textContent],
+ [".vtable tbody tr",el=>{const t=[...el.cells].slice(0,3).map(c=>c.textContent.replace(/\s*\/\s*/g," or "));return t.length===3?t.join(", "):"";}]
+];
+const SEL=RULES.map(r=>r[0]).join(",");
+let voice=null,rate=.9,cur=null;
+function pickVoice(){
+  try{
+    const vs=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));
+    voice=vs.find(v=>/Google US English|Samantha|Aria|Jenny|Zira|Karen|Moira/i.test(v.name))||vs.find(v=>/en-US/i.test(v.lang))||vs.find(v=>/en-GB/i.test(v.lang))||vs[0]||null;
+  }catch(e){}
+}
+try{pickVoice();speechSynthesis.addEventListener("voiceschanged",pickVoice);}catch(e){}
+function clean(t){return String(t).replace(/___+/g," blank ").replace(/^[✓✗✔✘+−]\s*/,"").replace(/\s+/g," ").replace(/🔊/g,"").trim();}
+function say(text,el){
+  text=clean(text); if(!text)return;
+  try{
+    speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(text);u.lang=(voice&&voice.lang)||"en-US";if(voice)u.voice=voice;u.rate=rate;
+    if(cur)cur.classList.remove("speaking");
+    cur=el||null;if(cur)cur.classList.add("speaking");
+    const done=()=>{if(cur===el&&el)el.classList.remove("speaking");};
+    u.onend=done;u.onerror=done;
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+function mark(root){
+  (root||document).querySelectorAll(SEL).forEach(el=>{
+    if(el.classList.contains("sayable"))return;
+    el.classList.add("sayable");el.setAttribute("title","Tap to hear");
+  });
+}
+document.addEventListener("click",e=>{
+  const t=e.target;
+  if(t.closest("a,summary,.opt,[data-w],.hide"))return;
+  for(const [sel,get] of RULES){
+    const el=t.closest(sel);
+    if(el){say(get(el),el);return;}
+  }
+});
+// keyboard: Enter on focused sayable
+document.addEventListener("keydown",e=>{
+  if(e.key!=="Enter"&&e.key!==" ")return;
+  const el=e.target.closest&&e.target.closest(".sayable");
+  if(!el||el.matches("button,a,input,summary"))return;
+  for(const [sel,get] of RULES){if(el.matches(sel)){e.preventDefault();say(get(el),el);return;}}
+});
+mark();
+let raf=0;new MutationObserver(()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>mark());}).observe(document.body,{childList:true,subtree:true});
+// hint line at the top of each learning section
+["tenses","conversations","conditionals","verbs","mistakes","slang","idioms","pronunciation","levels"].forEach(id=>{
+  const h=document.querySelector("#"+id+" .head");if(!h||h.querySelector(".sayhint"))return;
+  const p=document.createElement("p");p.className="sayhint";
+  p.innerHTML='🔊 <span>Tap any English sentence to hear it</span> <span class="ar" lang="ar">اضغط على أي جملة لتسمعها</span>';
+  h.appendChild(p);
+});
+// speed button
+const vb=document.createElement("button");vb.type="button";vb.className="voicebtn";vb.setAttribute("aria-label","Change speaking speed");
+const upd=()=>{vb.innerHTML=rate<.8?"🐢 Slow voice":"🔊 Normal voice";};
+vb.addEventListener("click",()=>{rate=rate<.8?.9:.65;upd();say("Hello, this is how I sound.",null);});
+upd();document.body.appendChild(vb);
 })();
 
 </script>
