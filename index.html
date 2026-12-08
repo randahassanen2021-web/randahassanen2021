@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Dr. Randa's English Family</title>
-<meta name="description" content="Learn English with Dr. Randa Hassanen: the 12 tenses with 20 examples each, tap-to-hear sentences, 170 irregular verbs, prefixes and suffixes, conversations, slang, idioms and a free level test with 5 versions.">
+<meta name="description" content="Learn English with Dr. Randa Hassanen: the 12 tenses with 20 examples each, the 4 conditionals with exercises, tap-to-hear sentences, 170 irregular verbs, prefixes and suffixes, conversations, slang, idioms and a free level test with 5 versions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Cairo:wght@500;700&display=swap">
@@ -373,6 +373,29 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .sayhint{display:inline-flex;align-items:center;gap:8px;margin:0;padding:8px 14px;border-radius:999px;background:var(--surface);border:1.5px dashed var(--line);color:var(--ink);font-size:.9rem;font-weight:600;width:fit-content;max-width:100%}
 .sayhint .ar{color:var(--muted);font-weight:500}
 .voicebtn{position:fixed;left:14px;bottom:14px;z-index:40;display:flex;gap:6px;align-items:center;padding:10px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:700;font-size:.85rem;box-shadow:0 4px 14px rgba(0,0,0,.14);cursor:pointer}
+/* ===== Conditionals: examples + exercises ===== */
+.cxb{margin-top:44px;background:var(--surface);border-radius:22px;border-top:8px solid var(--g);padding:clamp(18px,3vw,30px);display:grid;gap:26px}
+.cxb h3{margin:0;font-size:clamp(1.3rem,3vw,1.7rem)}
+.cxb .cxsub{margin:4px 0 0;color:var(--muted)}
+.cxb h4{margin:0 0 12px;font-size:1.05rem;color:var(--g)}
+.cxl{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px 26px!important}
+.cxl .bar-ar{display:block}
+.cxq{border:1.5px solid var(--line);border-radius:18px;padding:clamp(16px,2.5vw,24px);background:var(--bg)}
+.cxq .cxtop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:.9rem;font-weight:600}
+.cxq .cxbar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin:10px 0 4px}
+.cxq .cxbar i{display:block;height:100%;background:var(--g);width:0;transition:width .3s}
+.cxq .cxtext{font-family:var(--display);font-size:clamp(1.15rem,3vw,1.45rem);font-weight:700;margin:14px 0}
+.cxq .cxopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.cxq .cxopts button{font:600 1rem var(--body);text-align:left;padding:.8em 1em;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.cxq .cxopts button:hover:not(:disabled){border-color:var(--g)}
+.cxq .cxopts button.ok{background:#1f9d55;border-color:#1f9d55;color:#fff}
+.cxq .cxopts button.no{background:#d64545;border-color:#d64545;color:#fff}
+.cxq .cxfb{margin-top:14px;min-height:1.5em;font-size:.97rem}
+.cxq .cxfb .cxfull{font-weight:700;font-size:1.05rem;margin:0 0 6px}
+.cxq .cxgo{margin-top:12px;padding:10px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--surface);font:700 1rem var(--body);cursor:pointer}
+.cxq .cxres{text-align:center;padding:12px 0}
+.cxq .cxres b{font-size:2.2rem;display:block;color:var(--g)}
+.cxl li>div.sayable{position:relative;padding-right:22px}.cxl li>div.sayable::after{position:absolute;right:0;top:2px;content:"🔊"!important}
 </style>
 
 <header>
@@ -529,6 +552,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <article class="cc" style="--g:var(--past)"><p class="cnum">Third</p><h3>Past regrets</h3><span class="formula">If + had + V3, would have + V3</span><p class="cex">If you had called me, I would have helped.</p><p class="use">The past can't change.</p></article>
       </div>
       <p class="tip" style="margin-top:20px;max-width:720px"><b>Tip for Arabic speakers</b>Never put "will" after "if": "If it rains", not "If it will rain".</p>
+      <div id="cxRoot"></div>
     </div>
   </section>
 
@@ -1770,6 +1794,168 @@ const vb=document.createElement("button");vb.type="button";vb.className="voicebt
 const upd=()=>{vb.innerHTML=rate<.8?"🐢 Slow voice":"🔊 Normal voice";};
 vb.addEventListener("click",()=>{rate=rate<.8?.9:.65;upd();say("Hello, this is how I sound.",null);});
 upd();document.body.appendChild(vb);
+})();
+
+</script>
+<script>
+// ===== Conditionals: 12 examples + 15-question exercise for each of the 4 cases
+(function(){
+const root=document.getElementById("cxRoot"); if(!root) return;
+const E=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const C=[
+{id:"zero",name:"Zero conditional",ar:"الحالة الصفرية: حقائق وأشياء دائمة",col:"var(--present)",form:"If + present simple, present simple",
+ex:[
+["If you heat ice, it melts.","لو سخّنت الثلج، بيدوب."],
+["If you mix blue and yellow, you get green.","لو خلطت الأزرق مع الأصفر، بتحصل على الأخضر."],
+["Water boils if you heat it to 100 degrees.","الماء يغلي إذا سخّنته إلى 100 درجة."],
+["If I drink coffee at night, I can't sleep.","لو شربت قهوة بالليل، مبعرفش أنام."],
+["Plants die if they don't get water.","النباتات بتموت لو ما أخدتش مية."],
+["If you press this button, the door opens.","لو ضغطت على الزرار ده، الباب بيفتح."],
+["If it rains, the roads get slippery.","لو الدنيا مطرت، الطرق بتبقى زلقة."],
+["When you freeze water, it turns into ice.","لما تجمّد الماء، بيتحول لثلج."],
+["If people eat too much sugar, they gain weight.","لو الناس أكلوا سكر كتير، وزنهم بيزيد."],
+["If my brother is tired, he goes to bed early.","لو أخويا تعبان، بينام بدري."],
+["If you don't wear a coat in winter, you catch a cold.","لو ماتلبسش جاكيت في الشتا، بتاخد برد."],
+["Unless you water the flowers, they die.","لو ماسقيتش الورد، بيموت."]],
+q:[
+["If you heat water to 100°C, it ___.",["boils","will boil","would boil","boiled"],"For facts that are always true, use present simple in both parts."],
+["If I ___ coffee late at night, I can't sleep.",["drink","will drink","drank","would drink"],"Zero conditional: present simple after if."],
+["Plants die if they ___ water.",["don't get","won't get","didn't get","wouldn't get"],"Both parts are present simple: don't get / die."],
+["Which sentence is a zero conditional?",["If you mix red and blue, you get purple.","If you mixed red and blue, you would get purple.","If you will mix red and blue, you get purple.","If you had mixed red and blue, you would have got purple."],"A general fact: if + present, present."],
+["If the sun ___ out, the snow melts.",["comes","will come","came","would come"],"Present simple after if, present simple in the result."],
+["Ice ___ if you heat it.",["melts","will melt","would melt","melted"],"A scientific fact uses present simple."],
+["If he ___ a headache, he always takes an aspirin.",["gets","will get","got","would get"],"A habit or rule: present simple + present simple."],
+["Choose the correct sentence.",["If it rains, the streets get wet.","If it will rain, the streets get wet.","If it would rain, the streets get wet.","If it rained, the streets will get wet."],"Never use will or would directly after if in this type."],
+["Which word can replace “if” in: “If you freeze water, it turns to ice.”?",["When","Unless","Although","Because"],"In zero conditional, when and if mean almost the same thing. Unless means if not."],
+["What do we use the zero conditional for?",["Things that are always true","Imaginary situations","Past regrets","Plans for tomorrow"],"Zero conditional = facts, rules and general truths."],
+["If you feel dizzy, ___ down.",["sit","will sit","sat","would sit"],"The result part can be an imperative (a command)."],
+["“Unless you water the plants, they die.” means:",["If you don't water the plants, they die.","If you water the plants, they die.","If you watered the plants, they would die.","If you hadn't watered the plants, they would have died."],"Unless = if not."],
+["If metal ___, it expands.",["is heated","will be heated","was heated","would be heated"],"The passive also works: present passive in both parts."],
+["Children get sick if they ___ outside without a coat in winter.",["stay","will stay","stayed","would stay"],"Present simple after if."],
+["Choose the correct sentence.",["If I am tired, I go to bed early.","If I will be tired, I go to bed early.","If I was tired, I will go to bed early.","If I am tired, I would go to bed early."],"Present simple + present simple for a habit."]]},
+{id:"first",name:"First conditional",ar:"الحالة الأولى: مستقبل ممكن الحدوث",col:"var(--sky)",form:"If + present simple, will + verb",
+ex:[
+["If it rains tomorrow, we will stay at home.","لو الدنيا مطرت بكرة، هنفضل في البيت."],
+["If you study hard, you will pass the exam.","لو ذاكرت كويس، هتنجح في الامتحان."],
+["If I see Ali, I will give him your message.","لو شفت علي، هديله رسالتك."],
+["She will be angry if you are late.","هتزعل لو اتأخرت."],
+["If you don't hurry, you will miss the bus.","لو ما استعجلتش، هيفوتك الأوتوبيس."],
+["If the weather is nice, we will have a picnic.","لو الجو حلو، هنعمل نزهة."],
+["I will call you if I have time.","هكلمك لو كان عندي وقت."],
+["If you eat too much, you will feel sick.","لو أكلت كتير، هتحس إنك تعبان."],
+["Unless you leave now, you will be late.","لو ما مشيتش دلوقتي، هتتأخر."],
+["If he asks me, I will help him.","لو سألني، هساعده."],
+["We will cancel the trip if it snows.","هنلغي الرحلة لو تلجت."],
+["If you finish your homework, you can watch TV.","لو خلصت واجبك، تقدر تتفرج على التلفزيون."]],
+q:[
+["If it rains tomorrow, we ___ at home.",["will stay","would stay","stayed","stay"],"Real future: if + present, will + verb."],
+["If you ___ hard, you will pass the exam.",["study","will study","studied","would study"],"Use present simple after if, not will."],
+["She will be angry if you ___ late.",["are","will be","were","would be"],"After if we use present simple even for the future."],
+["If I see Ali, I ___ him your message.",["will give","would give","gave","had given"],"The result of a real possibility uses will."],
+["Unless you hurry, you ___ the train.",["will miss","would miss","missed","had missed"],"Unless you hurry = if you don't hurry. The result is will + verb."],
+["Choose the correct sentence.",["If you come, I will cook dinner.","If you will come, I will cook dinner.","If you would come, I will cook dinner.","If you came, I will cook dinner."],"Don't put will after if."],
+["What ___ if you don't call him?",["will he say","he will say","would he say","did he say"],"Question form of the result: will + subject + verb."],
+["If she ___ the job, she will move to Dubai.",["gets","will get","got","would get"],"Present simple after if."],
+["We ___ the picnic if the weather is bad.",["will cancel","would cancel","cancelled","have cancelled"],"A real possibility: will + verb."],
+["“Unless it stops raining, we won't go out.” means:",["If it doesn't stop raining, we won't go out.","If it stops raining, we won't go out.","If it stopped raining, we wouldn't go out.","If it hadn't stopped raining, we wouldn't have gone out."],"Unless = if not."],
+["I will lend you my car if you ___ careful.",["are","will be","were","would be"],"Present simple after if."],
+["If you ___ me tomorrow, we can have lunch.",["call","will call","called","would call"],"The result can use can, may or might instead of will."],
+["Choose the correct sentence.",["If he doesn't hurry, he will be late.","If he won't hurry, he will be late.","If he didn't hurry, he will be late.","If he doesn't hurry, he would be late."],"First conditional: if + present, will."],
+["If you take this medicine, you ___ better. (possible)",["might feel","might felt","might to feel","might feeling"],"Might + base verb expresses a weaker possibility."],
+["I will call you as soon as I ___ home.",["get","will get","got","would get"],"After as soon as, when, before and after, use present simple for the future."]]},
+{id:"second",name:"Second conditional",ar:"الحالة الثانية: خيال أو شيء غير حقيقي الآن",col:"var(--future)",form:"If + past simple, would + verb",
+ex:[
+["If I had a million pounds, I would travel the world.","لو كان عندي مليون جنيه، كنت هسافر حول العالم."],
+["If I were you, I would see a doctor.","لو كنت مكانك، كنت هروح لدكتور."],
+["If she had more time, she would learn French.","لو كان عندها وقت أكتر، كانت هتتعلم فرنسي."],
+["If we lived near the sea, we would swim every day.","لو كنا عايشين جنب البحر، كنا هنسبح كل يوم."],
+["If he studied harder, he would pass the exam.","لو ذاكر أكتر، كان هينجح في الامتحان."],
+["If I could fly, I would visit every country.","لو كنت أقدر أطير، كنت هزور كل البلاد."],
+["What would you do if you saw a lion?","كنت هتعمل إيه لو شفت أسد؟"],
+["If it weren't so cold, we would go out.","لو الجو مكانش بارد كده، كنا هنخرج."],
+["They would be happier if they had a bigger house.","كانوا هيبقوا أسعد لو عندهم بيت أكبر."],
+["If I knew his number, I would call him.","لو كنت أعرف رقمه، كنت هكلمه."],
+["If I were the president, I would build more schools.","لو كنت الرئيس، كنت هبني مدارس أكتر."],
+["I would buy a car if I had enough money.","كنت هشتري عربية لو معايا فلوس كفاية."]],
+q:[
+["If I ___ a million pounds, I would travel the world.",["had","have","would have","will have"],"Unreal now: if + past simple, would + verb."],
+["If she had more time, she ___ a language course.",["would take","will take","took","would have taken"],"The result uses would + base verb."],
+["If I ___ you, I would see a doctor.",["were","am","will be","had been"],"Use were for all persons in advice with “If I were you”."],
+["If he ___ harder, he would pass the exam.",["studied","studies","will study","had studied"],"Past simple after if for an unreal present."],
+["What would you do if you ___ a ghost?",["saw","see","will see","had seen"],"Past simple after if in the second conditional."],
+["If I were you, I ___ that job.",["would take","will take","took","would have taken"],"Advice: If I were you, I would + verb."],
+["If I ___ a bird, I would fly to you.",["were","would be","am","will be"],"Were is the correct form after if in this type."],
+["Choose the correct sentence.",["If I had a car, I would drive to work.","If I would have a car, I would drive to work.","If I have a car, I would drive to work.","If I had a car, I will drive to work."],"If + past simple, would + verb."],
+["They ___ happier if they lived near the sea.",["would be","will be","were","had been"],"The result of an imaginary situation uses would."],
+["If it ___ so cold, we would go to the beach.",["weren't","isn't","wouldn't be","hadn't been"],"Unreal now: past simple (weren't) after if."],
+["“If I knew his number, I would call him.” means:",["I don't know his number.","I know his number.","I knew his number but I didn't call.","I will know his number."],"The second conditional describes the opposite of the real situation now."],
+["If I had wings, I ___ fly.",["could","can","will","would have"],"Could can replace would to say ability."],
+["Would you help me if I ___ you?",["asked","ask","will ask","would ask"],"Past simple after if."],
+["If she ___ speak French, she could work in Paris.",["could","can","will","would"],"Could (past of can) after if for an unreal ability."],
+["Which sentence is about an imaginary situation?",["If I were a bird, I would fly across the sea.","If it rains, I will take an umbrella.","If you heat ice, it melts.","If I had seen him, I would have said hello."],"Imaginary present = if + past simple, would."]]},
+{id:"third",name:"Third conditional",ar:"الحالة الثالثة: ندم أو شيء مستحيل في الماضي",col:"var(--past)",form:"If + past perfect, would have + past participle",
+ex:[
+["If I had studied harder, I would have passed the exam.","لو كنت ذاكرت أكتر، كنت نجحت في الامتحان."],
+["If she hadn't missed the bus, she wouldn't have been late.","لو ما فاتهاش الأوتوبيس، ما كانتش اتأخرت."],
+["We would have won if we had played better.","كنا كسبنا لو لعبنا أحسن."],
+["If you had called me, I would have helped you.","لو كنت كلمتني، كنت ساعدتك."],
+["If he had checked the map, he wouldn't have got lost.","لو كان بص على الخريطة، ما كانش تاه."],
+["If it hadn't rained, we would have gone to the beach.","لو ما كانتش مطرت، كنا روحنا البحر."],
+["They would have caught the train if they had left earlier.","كانوا لحقوا القطر لو خرجوا بدري."],
+["If I had known, I would have told you.","لو كنت أعرف، كنت قلتلك."],
+["She would have got the job if she had been better prepared.","كانت خدت الوظيفة لو كانت متحضرة أحسن."],
+["If we had taken a taxi, we would have arrived on time.","لو كنا ركبنا تاكسي، كنا وصلنا في الميعاد."],
+["If I had saved more money, I could have bought a car.","لو كنت وفرت فلوس أكتر، كنت قدرت أشتري عربية."],
+["Had I known, I would have called you.","لو كنت أعرف، كنت كلمتك."]],
+q:[
+["If I ___ harder, I would have passed.",["had studied","studied","would study","have studied"],"Unreal past: if + past perfect, would have + V3."],
+["If she hadn't missed the bus, she ___ late.",["wouldn't have been","wouldn't be","won't be","hadn't been"],"The result is would have + past participle."],
+["We ___ the match if we had played better.",["would have won","would win","will win","had won"],"Past regret: would have + V3."],
+["If you ___ me, I would have helped you.",["had called","called","would call","have called"],"Past perfect after if."],
+["If he ___ the map, he wouldn't have got lost.",["had checked","checked","would check","has checked"],"If + had + V3."],
+["“If I had known, I would have told you.” means:",["I didn't know, so I didn't tell you.","I knew and I told you.","I don't know now.","I will tell you if I know."],"The third conditional describes the opposite of what really happened."],
+["Choose the correct sentence.",["If I had known, I would have come.","If I would have known, I would have come.","If I knew, I would have come.","If I had known, I would come."],"Never use would have after if in this type."],
+["They ___ the train if they had left earlier.",["wouldn't have missed","won't miss","wouldn't miss","hadn't missed"],"Result: would have + V3."],
+["If it hadn't rained, we ___ to the beach.",["would have gone","would go","will go","had gone"],"Result in the past: would have + V3."],
+["What would you have done if you ___ the money?",["had found","found","would find","have found"],"Past perfect after if."],
+["Which sentence is about a past situation that did not happen?",["If I had saved more money, I could have bought a car.","If I save more money, I can buy a car.","If I saved more money, I could buy a car.","If I had saved more money, I can buy a car."],"Past perfect + could have + V3 refers to the past."],
+["Sara would have got the job if she ___ better prepared.",["had been","was","were","would be"],"Past perfect of be: had been."],
+["If I had had time, I ___ you.",["would have visited","would visit","will visit","had visited"],"Result: would have + V3."],
+["She wouldn't have been angry if you ___ her.",["hadn't ignored","didn't ignore","wouldn't ignore","haven't ignored"],"Negative past perfect: hadn't + V3."],
+["“Had I known, I would have called.” means:",["If I had known, I would have called.","If I knew, I would call.","If I know, I will call.","If I hadn't known, I would have called."],"Had + subject + V3 is a formal way to say if + had + V3."]]}
+];
+function fullSentence(q,ans){ return /___/.test(q)?q.replace("___",ans).replace(/\s*\(possible\)/,""):""; }
+root.innerHTML=C.map((c,k)=>`<section class="cxb" id="cx-${c.id}" style="--g:${c.col}">
+  <div><h3>${E(c.name)} <span class="ar" lang="ar" style="font-weight:600;font-size:.9em;color:var(--muted)">${E(c.ar)}</span></h3><p class="cxsub"><b>${E(c.form)}</b></p></div>
+  <div><h4>${c.ex.length} example sentences · tap a sentence to hear it</h4>
+    <ul class="ex2 cxl">${c.ex.map((e,i)=>`<li><span class="mk">${i+1}</span><div>${E(e[0])}<span class="bar-ar" lang="ar">${E(e[1])}</span></div></li>`).join("")}</ul></div>
+  <div><h4>Exercise: ${c.q.length} questions</h4><div class="cxq" data-k="${k}"></div></div>
+</section>`).join("");
+const st=C.map(()=>({i:0,s:0,items:[],lock:false}));
+function start(k){const s=st[k];s.i=0;s.s=0;s.lock=false;s.items=sh(C[k].q).map(q=>({q:q[0],o:sh(q[1]),a:q[1][0],x:q[2]}));draw(k);}
+function draw(k){
+  const s=st[k],box=root.querySelector(`.cxq[data-k="${k}"]`),n=s.items.length;
+  if(s.i>=n){
+    const m=s.s>=n-2?"Excellent! You really understand this conditional.":s.s>=Math.round(n*.6)?"Good work. Read the examples again and try once more.":"Keep practising. Read the examples above, then try again.";
+    box.innerHTML=`<div class="cxres"><b>${s.s} / ${n}</b><p>${m}</p><button class="cxgo" type="button" data-again>Try again (new order)</button></div>`;return;}
+  const it=s.items[s.i];s.lock=false;
+  box.innerHTML=`<div class="cxtop"><span>Question ${s.i+1} of ${n}</span><span>Score: ${s.s}</span></div><div class="cxbar"><i style="width:${s.i/n*100}%"></i></div>
+   <p class="cxtext qtext">${E(it.q)}</p><div class="cxopts">${it.o.map(o=>`<button type="button" data-o="${E(o)}">${E(o)}</button>`).join("")}</div><div class="cxfb" aria-live="polite"></div>`;
+}
+root.addEventListener("click",e=>{
+  const box=e.target.closest(".cxq");if(!box)return;const k=+box.dataset.k,s=st[k];
+  if(e.target.closest("[data-again]")){start(k);return;}
+  if(e.target.closest("[data-next]")){s.i++;draw(k);return;}
+  const b=e.target.closest("[data-o]");if(!b||s.lock)return;
+  s.lock=true;const it=s.items[s.i],ok=b.dataset.o===it.a;if(ok)s.s++;
+  box.querySelectorAll("[data-o]").forEach(x=>{x.disabled=true;if(x.dataset.o===it.a)x.classList.add("ok");});
+  if(!ok)b.classList.add("no");
+  const full=fullSentence(it.q,it.a);
+  const fb=box.querySelector(".cxfb");
+  fb.innerHTML=`<p><b>${ok?"Correct!":"Not quite."}</b> ${E(it.x)}</p>${full?`<p class="cxfull cex">${E(full)}</p>`:""}<button class="cxgo" type="button" data-next>${s.i+1>=s.items.length?"See my score":"Next question"}</button>`;
+});
+C.forEach((c,k)=>start(k));
 })();
 
 </script>
